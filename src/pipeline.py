@@ -114,6 +114,14 @@ def validate(db,manifest):
         quality=dict(zip(['rows','unknown_area','missing_coordinates'],c.execute('SELECT count(*),sum(community_area IS NULL),sum(latitude IS NULL) FROM crimes').fetchone()))
     dump(ROOT/'reports/quality.json',quality); return quality
 
+def change_years(annual,end_year):
+    """Peak equal-month year, the lowest year before it, and the latest year."""
+    counts={r['year']:r['incidents'] for r in annual}
+    peak=max(counts,key=counts.get)
+    earlier=[y for y in counts if y<peak]
+    base=min(earlier,key=counts.get) if earlier else peak
+    return {'base_year':base,'peak_year':peak,'end_year':end_year}
+
 def analyze(db,cfg):
     # A fixed exclusive end on month day 01 makes equal Jan..previous-month windows.
     end=dt.date.fromisoformat(cfg['end'])
@@ -121,13 +129,17 @@ def analyze(db,cfg):
     last_year=end.year if end.month>1 else end.year-1
     months=end.month-1 if end.month>1 else 12
     parameters={'comparison_months':months, 'last_year':last_year}
-    query_names=('annual','category_year','monthly','time','season','areas','categories','domestic')
+    query_names=('annual','category_year','monthly','time','season','areas','categories','domestic',
+                 'category_change','subtype_year','label_changes')
     queries={name:(ROOT/'sql'/f'{name}.sql').read_text() for name in query_names}
     out={}
     with sqlite3.connect(db) as c:
         c.row_factory=sqlite3.Row
         for name,q in queries.items():
             rows=[dict(r) for r in c.execute(q,parameters)]; out[name]=rows
+            # annual.sql runs first; its totals fix the base/peak years for category_change.sql.
+            if name=='annual': parameters.update(change_years(rows,last_year))
+            if not rows: continue
             with (ROOT/'reports'/f'{name}.csv').open('w',newline='') as f:
                 writer=csv.DictWriter(f,fieldnames=list(rows[0])); writer.writeheader(); writer.writerows(rows)
     # Normalize season counts by actual calendar days in complete years.
@@ -136,7 +148,8 @@ def analyze(db,cfg):
     while date<dt.date(last_year,1,1):
         days[('Winter','Spring','Summer','Autumn')[(date.month%12)//3]]+=1; date+=dt.timedelta(days=1)
     for r in out['season']: r['days']=days[r['season']]; r['incidents_per_day']=r['incidents']/r['days']
-    out['window']={'start':cfg['start'],'end_exclusive':cfg['end'],'comparison_months':months,'last_year':last_year}
+    out['window']={'start':cfg['start'],'end_exclusive':cfg['end'],'comparison_months':months,'last_year':last_year,
+                   **{k:parameters[k] for k in ('base_year','peak_year','end_year')}}
     dump(ROOT/'reports/analysis.json',out)
     return out
 

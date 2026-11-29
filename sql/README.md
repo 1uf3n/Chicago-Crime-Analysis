@@ -1,6 +1,6 @@
 # SQL analysis
 
-These are the actual SQL files executed by `src/pipeline.py:analyze`, not duplicate examples. They query the SQLite `crimes` table after extraction and cleaning. The pipeline binds `comparison_months` and `last_year` from the configured exclusive cutoff. The current study uses 10 and 2026.
+These are the actual SQL files executed by `src/pipeline.py:analyze`, not duplicate examples. They query the SQLite `crimes` table after extraction and cleaning. The pipeline binds `comparison_months` and `last_year` from the configured exclusive cutoff. The current study uses 10 and 2026. After `annual.sql` runs, it also binds `base_year` (lowest year before the peak), `peak_year` and `end_year` from the annual totals: 2021, 2023 and 2026 for this snapshot.
 
 | File | SQL concepts | Output |
 |---|---|---|
@@ -12,6 +12,9 @@ These are the actual SQL files executed by `src/pipeline.py:analyze`, not duplic
 | areas.sql | LEFT JOIN to `community_areas`, NULL grouping, numeric division | Community names, counts and arrest shares |
 | categories.sql | Aggregation and calculated ratio | Category arrest shares |
 | domestic.sql | Equal-month filter, calculated ratio | Domestic-flag share by year |
+| category_change.sql | CTE, conditional SUM, window function `SUM() OVER ()`, NULLIF | Each category's share of the rise to the peak year and the fall since |
+| subtype_year.sql | Three grouping columns | Source sub-type (description) counts by year |
+| label_changes.sql | Multiple CTEs, scalar subquery, conditional MIN | Sub-types that appear abruptly, flagging likely recording changes |
 
 Run the pipeline first to create `data/crimes.sqlite`. Example using Python, with no SQLite CLI dependency:
 
