@@ -106,11 +106,12 @@ def load(raw,db,cfg):
 
 def validate(db,manifest):
     with sqlite3.connect(db) as c:
+        # Explicit checks, not assert: assert statements are removed under python -O.
         n=c.execute('SELECT count(*) FROM crimes').fetchone()[0]
-        assert n==manifest['count'], 'Row reconciliation failed'
-        assert c.execute('PRAGMA integrity_check').fetchone()[0]=='ok'
-        assert not c.execute('PRAGMA foreign_key_check').fetchall(), 'Foreign-key check failed'
-        assert c.execute('SELECT count(*) FROM community_areas').fetchone()[0]==77, 'Expected 77 community areas'
+        if n!=manifest['count']: raise ValueError('Row reconciliation failed')
+        if c.execute('PRAGMA integrity_check').fetchone()[0]!='ok': raise ValueError('SQLite integrity check failed')
+        if c.execute('PRAGMA foreign_key_check').fetchall(): raise ValueError('Foreign-key check failed')
+        if c.execute('SELECT count(*) FROM community_areas').fetchone()[0]!=77: raise ValueError('Expected 77 community areas')
         quality=dict(zip(['rows','unknown_area','missing_coordinates'],c.execute('SELECT count(*),sum(community_area IS NULL),sum(latitude IS NULL) FROM crimes').fetchone()))
     dump(ROOT/'reports/quality.json',quality); return quality
 
@@ -130,7 +131,7 @@ def analyze(db,cfg):
     months=end.month-1 if end.month>1 else 12
     parameters={'comparison_months':months, 'last_year':last_year}
     query_names=('annual','category_year','monthly','time','season','areas','categories','domestic',
-                 'category_change','subtype_year','label_changes')
+                 'category_change','subtype_year','label_changes','area_adjusted')
     queries={name:(ROOT/'sql'/f'{name}.sql').read_text() for name in query_names}
     out={}
     with sqlite3.connect(db) as c:

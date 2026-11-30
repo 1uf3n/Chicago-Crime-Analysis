@@ -15,6 +15,7 @@ These are the actual SQL files executed by `src/pipeline.py:analyze`, not duplic
 | category_change.sql | CTE, conditional SUM, window function `SUM() OVER ()`, NULLIF | Each category's share of the rise to the peak year and the fall since |
 | subtype_year.sql | Three grouping columns | Source sub-type (description) counts by year |
 | label_changes.sql | Multiple CTEs, scalar subquery, conditional MIN | Sub-types that appear abruptly, flagging likely recording changes |
+| area_adjusted.sql | Two CTEs, JOIN USING, weighted average (direct standardization) | Crude and crime-mix-adjusted arrest share by community |
 
 Run the pipeline first to create `data/crimes.sqlite`. Example using Python, with no SQLite CLI dependency:
 
