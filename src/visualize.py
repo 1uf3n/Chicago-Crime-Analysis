@@ -5,12 +5,30 @@ ROOT=Path(__file__).resolve().parents[1]
 
 def svg(title,body,w=1000,h=560):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="{html.escape(title)}"><rect width="100%" height="100%" fill="#ffffff"/><style>text{{font-family:Arial;fill:#183044;font-size:15px}}</style><text x="30" y="32" style="font-size:23px;font-weight:bold">{html.escape(title)}</text>{body}</svg>'
-def bars(title,labels,values,fmt=lambda v:f'{v:,.0f}'):
-    body=''; maximum=max(values) or 1
+ARREST_TOP_N=7  # Must match the arrest-share slides in presentation/.
+def bars(title,labels,values,fmt=lambda v:f'{v:,.0f}',sort=False,reference=None,reference_label='Citywide'):
+    """Horizontal bars. sort=True orders by value (largest first); reference draws a dashed line."""
+    labels,values=list(labels),list(values)
+    if sort: labels,values=map(list,zip(*sorted(zip(labels,values),key=lambda t:t[1],reverse=True)))
+    body=''; maximum=max(values+[reference or 0]) or 1
     for i,(label,value) in enumerate(zip(labels,values)):
         y=65+i*39; width=value/maximum*560
         body+=f'<text x="20" y="{y+19}">{html.escape(str(label))}</text><rect x="300" y="{y}" width="{width}" height="26" fill="#167d9a"/><text x="{310+width}" y="{y+19}">{fmt(value)}</text>'
-    return svg(title,body,h=max(250,100+len(labels)*39))
+    if reference is not None:
+        x=300+reference/maximum*560; bottom=65+len(labels)*39
+        body+=f'<path d="M{x:.1f} 58V{bottom}" stroke="#d36b32" stroke-width="2" stroke-dasharray="6 4"/><text x="{x+6:.1f}" y="{bottom+20}" style="fill:#d36b32;font-size:13px">{html.escape(reference_label)} {fmt(reference)}</text>'
+    return svg(title,body,h=max(250,120+len(labels)*39))
+def paired_bars(title,labels,first,second,names,fmt):
+    """Two bars per label, for crude versus adjusted comparisons."""
+    body=''; maximum=max(first+second) or 1; colors=('#9fb7c2','#167d9a')
+    for k,(name,col) in enumerate(zip(names,colors)):
+        body+=f'<rect x="{300+k*230}" y="48" width="16" height="16" fill="{col}"/><text x="{322+k*230}" y="61" style="font-size:13px">{html.escape(name)}</text>'
+    for i,label in enumerate(labels):
+        y=80+i*52; body+=f'<text x="20" y="{y+26}">{html.escape(str(label))}</text>'
+        for k,(vals,col) in enumerate(zip((first,second),colors)):
+            yy=y+k*22; width=vals[i]/maximum*560
+            body+=f'<rect x="300" y="{yy}" width="{width}" height="20" fill="{col}"/><text x="{308+width}" y="{yy+15}" style="font-size:13px">{fmt(vals[i])}</text>'
+    return svg(title,body,h=120+len(labels)*52)
 def diverging(title,rows,note=''):
     """Paired bars: each category's change in the rise (left panel) and fall (right panel)."""
     scale=max(abs(v) for r in rows for v in (r['rise'],r['fall'])) or 1
@@ -57,14 +75,22 @@ def build(a,raw):
         body+=f'<polyline points="{points}" fill="none" stroke="{col}" stroke-width="3"/>'
         j=top.index(typ);body+=f'<text x="730" y="{130+j*45}" style="fill:{col};font-size:13px">{typ}</text>'
     charts['category_trends']=svg('Five largest categories, equal-month annual counts',body)
-    charts['category_arrests']=bars('Recorded arrest share, ten largest categories',[r['primary_type'] for r in a['categories'][:10]],[r['arrest_rate'] for r in a['categories'][:10]],lambda v:f'{v:.1%}')
+    pct=lambda v:f'{v:.1%}'
+    # Citywide share over every record (unknown community codes included).
+    citywide=sum(r['arrests'] for r in a['areas'])/sum(r['incidents'] for r in a['areas'])
+    n=ARREST_TOP_N; cats=a['categories'][:n]
+    charts['category_arrests']=bars(f'Recorded arrest share, {n} largest categories',[r['primary_type'] for r in cats],[r['arrest_rate'] for r in cats],pct,sort=True,reference=citywide)
     charts['season']=bars('Seasonal incidents per calendar day, complete years',[r['season'] for r in a['season']],[r['incidents_per_day'] for r in a['season']])
     bounds=json.loads((raw/'boundaries.json').read_text()); names={int(r['area_num_1']):r['community'].title() for r in bounds}
     areas=[r for r in a['areas'] if r['community_area'] is not None]
     charts['areas']=bars('Largest community totals, entire extraction window',[names.get(r['community_area'],str(r['community_area'])) for r in areas[:10]],[r['incidents'] for r in areas[:10]])
-    charts['area_arrests']=bars('Recorded arrest share, ten largest communities',[names.get(r['community_area'],str(r['community_area'])) for r in areas[:10]],[r['arrest_rate'] for r in areas[:10]],lambda v:f'{v:.1%}')
+    charts['area_arrests']=bars(f'Recorded arrest share, {n} largest communities',[names.get(r['community_area'],str(r['community_area'])) for r in areas[:n]],[r['arrest_rate'] for r in areas[:n]],pct,sort=True,reference=citywide)
+    if 'area_adjusted' in a:
+        adj=sorted(a['area_adjusted'][:n],key=lambda r:r['crude_arrest_rate'],reverse=True)
+        charts['area_arrests_adjusted']=paired_bars(f'Crude vs crime-mix-adjusted arrest share, {n} largest communities',
+            [r['community_name'] for r in adj],[r['crude_arrest_rate'] for r in adj],[r['adjusted_arrest_rate'] for r in adj],
+            ('Crude share','Adjusted to citywide crime mix'),pct)
     # Year-by-year shares over the same calendar months (equal exposure per year).
-    pct=lambda v:f'{v:.1%}'
     charts['arrest_trend']=bars(f'Recorded arrest share by year, {period}',
         [r['year'] for r in annual],[r['arrests']/r['incidents'] for r in annual],pct)
     if 'domestic' in a:

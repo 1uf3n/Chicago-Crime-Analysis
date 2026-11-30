@@ -69,6 +69,22 @@ class SQLTests(unittest.TestCase):
         self.db.executemany('INSERT INTO crimes(year,month,primary_type,description,arrest) VALUES(?,?,?,?,0)', old + new)
         rows = self.db.execute((SQL / 'label_changes.sql').read_text()).fetchall()
         self.assertEqual(rows, [('THEFT','NEW',202408,2)])
+    def test_mix_adjusted_arrest_share(self):
+        # Two communities with identical within-category arrest shares but
+        # different crime mixes: crude shares differ, adjusted shares match.
+        self.db.executescript('''DELETE FROM crimes;
+          INSERT INTO community_areas VALUES (29,'North Lawndale');
+          INSERT INTO crimes(year,month,primary_type,arrest,community_area) VALUES
+          (2025,1,'NARCOTICS',1,25),(2025,1,'THEFT',0,25),(2025,1,'THEFT',0,25),(2025,1,'THEFT',0,25),
+          (2025,1,'NARCOTICS',1,29),(2025,1,'NARCOTICS',1,29),(2025,1,'NARCOTICS',1,29),(2025,1,'THEFT',0,29);''')
+        rows = {r[0]: r for r in self.query('area_adjusted')}
+        self.assertAlmostEqual(rows[25][4], 0.25)
+        self.assertAlmostEqual(rows[29][4], 0.75)
+        self.assertAlmostEqual(rows[25][5], rows[29][5])
+        self.assertAlmostEqual(rows[25][5], 0.5)
+
+    def test_adjusted_excludes_unknown_community(self):
+        self.assertNotIn(None, [r[0] for r in self.query('area_adjusted')])
 
 if __name__ == '__main__':
     unittest.main()

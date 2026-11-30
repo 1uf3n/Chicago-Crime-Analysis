@@ -45,7 +45,7 @@ class PipelineTests(unittest.TestCase):
                 self.assertEqual(c.execute('select a.name from crimes c join community_areas a on a.area_num=c.community_area').fetchone()[0],'Area 25')
                 self.assertEqual(c.execute('select primary_type from crime_types').fetchall(),[('THEFT',)])
                 c.execute('insert into crimes(id,date,primary_type,arrest,domestic) values(999,"2024-01-01","UNKNOWN TYPE",0,0)')
-            with patch('pipeline.dump'), self.assertRaises(AssertionError):
+            with patch('pipeline.dump'), self.assertRaises(ValueError):
                 validate(db,{'count':2})
     def test_dag_order(self):
         seen=set()
