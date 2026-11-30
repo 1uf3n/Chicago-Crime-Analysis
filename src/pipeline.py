@@ -123,6 +123,14 @@ def change_years(annual,end_year):
     base=min(earlier,key=counts.get) if earlier else peak
     return {'base_year':base,'peak_year':peak,'end_year':end_year}
 
+def concentration(areas):
+    """How concentrated records are across known communities (unknown codes excluded)."""
+    counts=sorted((r['incidents'] for r in areas if r['community_area'] is not None),reverse=True)
+    total=sum(counts)
+    return {'communities':len(counts),'known_records':total,
+            **{f'top{k}_share':sum(counts[:k])/total for k in (5,10,20)},
+            'largest':counts[0],'smallest':counts[-1],'largest_to_smallest':counts[0]/counts[-1]}
+
 def analyze(db,cfg):
     # A fixed exclusive end on month day 01 makes equal Jan..previous-month windows.
     end=dt.date.fromisoformat(cfg['end'])
@@ -131,7 +139,8 @@ def analyze(db,cfg):
     months=end.month-1 if end.month>1 else 12
     parameters={'comparison_months':months, 'last_year':last_year}
     query_names=('annual','category_year','monthly','time','season','areas','categories','domestic',
-                 'category_change','subtype_year','label_changes','area_adjusted')
+                 'category_change','subtype_year','label_changes','area_adjusted',
+                 'area_profile','area_change','category_arrest_year','arrest_composition')
     queries={name:(ROOT/'sql'/f'{name}.sql').read_text() for name in query_names}
     out={}
     with sqlite3.connect(db) as c:
@@ -149,6 +158,7 @@ def analyze(db,cfg):
     while date<dt.date(last_year,1,1):
         days[('Winter','Spring','Summer','Autumn')[(date.month%12)//3]]+=1; date+=dt.timedelta(days=1)
     for r in out['season']: r['days']=days[r['season']]; r['incidents_per_day']=r['incidents']/r['days']
+    out['area_concentration']=concentration(out['areas'])
     out['window']={'start':cfg['start'],'end_exclusive':cfg['end'],'comparison_months':months,'last_year':last_year,
                    **{k:parameters[k] for k in ('base_year','peak_year','end_year')}}
     dump(ROOT/'reports/analysis.json',out)

@@ -29,12 +29,12 @@ def paired_bars(title,labels,first,second,names,fmt):
             yy=y+k*22; width=vals[i]/maximum*560
             body+=f'<rect x="300" y="{yy}" width="{width}" height="20" fill="{col}"/><text x="{308+width}" y="{yy+15}" style="font-size:13px">{fmt(vals[i])}</text>'
     return svg(title,body,h=120+len(labels)*52)
-def diverging(title,rows,note=''):
+def diverging(title,rows,note='',label='primary_type'):
     """Paired bars: each category's change in the rise (left panel) and fall (right panel)."""
     scale=max(abs(v) for r in rows for v in (r['rise'],r['fall'])) or 1
     body='<text x="330" y="62" style="font-weight:bold">Rise</text><text x="800" y="62" style="font-weight:bold">Fall</text>'
     for i,r in enumerate(rows):
-        y=80+i*40; body+=f'<text x="20" y="{y+19}">{html.escape(r["primary_type"].title())}</text>'
+        y=80+i*40; body+=f'<text x="20" y="{y+19}">{html.escape(r[label].title())}</text>'
         for x0,key,share,col in ((330,'rise','rise_share','#167d9a'),(800,'fall','fall_share','#d36b32')):
             v=r[key]; w=abs(v)/scale*130; x=x0 if v>=0 else x0-w
             pct=f' ({r[share]:.0%})' if r[share] is not None and r[share]>=0 else ''  # share only for same-direction moves
@@ -43,11 +43,12 @@ def diverging(title,rows,note=''):
     body+=f'<text x="20" y="{110+len(rows)*40}" style="font-size:13px">{html.escape(note)}</text>'
     return svg(title,body,h=140+len(rows)*40)
 
-def lines(title,years,series,note=''):
-    """Simple multi-line chart; series is a list of (label, colour, {year: value})."""
-    maximum=max((v for _,_,vals in series for v in vals.values()),default=0) or 1; body=''
+def lines(title,years,series,note='',fmt=lambda v:f'{v/1000:.1f}k',top=None):
+    """Simple multi-line chart; series is a list of (label, colour, {year: value}).
+    fmt labels the y axis; top fixes the axis maximum (default: largest value)."""
+    maximum=top or max((v for _,_,vals in series for v in vals.values()),default=0) or 1; body=''
     for j in range(5):
-        y=460-j*90; body+=f'<text x="10" y="{y}">{maximum*j/4/1000:.1f}k</text><path d="M60 {y}H700" stroke="#dde5e8"/>'
+        y=460-j*90; body+=f'<text x="10" y="{y}">{fmt(maximum*j/4)}</text><path d="M60 {y}H700" stroke="#dde5e8"/>'
     for i,year in enumerate(years): body+=f'<text x="{60+i*100}" y="490">{year}</text>'
     ends=[]
     for label,col,vals in series:
@@ -96,6 +97,18 @@ def build(a,raw):
     if 'domestic' in a:
         charts['domestic_trend']=bars(f'Share of records flagged domestic, {period}',
             [r['year'] for r in a['domestic']],[r['domestic_rate'] for r in a['domestic']],pct)
+    if a.get('arrest_composition'):
+        comp=a['arrest_composition'][:8]  # already ordered by arrests
+        charts['arrest_composition']=paired_bars('Share of all records vs share of all arrests, by category',
+            [r['primary_type'].title() for r in comp],[r['record_share'] for r in comp],[r['arrest_share'] for r in comp],
+            ('Share of records','Share of arrests'),pct)
+    if a.get('category_arrest_year'):
+        trend={}
+        for r in a['category_arrest_year']: trend.setdefault(r['primary_type'],{})[r['year']]=r['arrest_rate']
+        charts['category_arrest_trend']=lines(f'Recorded arrest share by year, five largest categories, {period}',years,
+            [(t.title(),c,trend.get(t,{})) for t,c in zip(top,colors)],
+            'Equal months each year. Recent records have had less time for arrest flags to be updated.',
+            fmt=lambda v:f'{v:.0%}',top=math.ceil(max(trend[t][y] for t in top for y in trend.get(t,{}))*20)/20)
     peak=max(r['incidents'] for r in a['time']);body=''
     for h in range(24): body+=f'<text x="{115+h*34}" y="65">{h}</text>'
     for d,name in enumerate(['Mon','Tue','Wed','Thu','Fri','Sat','Sun']): body+=f'<text x="30" y="{100+d*51}">{name}</text>'
@@ -117,6 +130,21 @@ def build(a,raw):
     body+='<text x="680" y="110">Reported incident counts</text><text x="680" y="145">Darker = more incidents</text>'
     body+=f'<text x="680" y="180">Range: {min(counts.values()):,}–{maximum:,}</text><text x="680" y="225">77 community areas</text><text x="680" y="260">Hover for names and counts</text><text x="680" y="310">Counts are not population rates</text>'
     charts['community_map']=svg('Chicago community area crime counts',body,h=650)
+    if a.get('area_profile'):
+        # Theft- versus battery-heavy profiles among the largest communities.
+        prof={}
+        for r in a['area_profile']: prof.setdefault(r['community_name'],{})[r['primary_type']]=r['share']
+        big=[r['community_name'] for r in areas[:ARREST_TOP_N] if {'THEFT','BATTERY'}<=set(prof.get(r['community_name'],{}))]
+        big.sort(key=lambda name:prof[name]['THEFT']-prof[name]['BATTERY'],reverse=True)
+        charts['area_profiles']=paired_bars(f'Theft vs battery share of records, {len(big)} largest communities',
+            big,[prof[b]['THEFT'] for b in big],[prof[b]['BATTERY'] for b in big],('Theft share','Battery share'),pct)
+    if a.get('area_change'):
+        w=a['window']
+        movers=sorted(a['area_change'],key=lambda r:abs(r['rise'])+abs(r['fall']),reverse=True)[:ARREST_TOP_N]
+        charts['area_change']=diverging(
+            f"Community contributions: rise {w['base_year']}→{w['peak_year']}, fall {w['peak_year']}→{w['end_year']} ({period})",
+            movers,'Change in records. Percentages: share of the change across known communities, for communities moving with it.',
+            label='community_name')
     if a.get('category_change'):
         w=a['window']; change=a['category_change']
         movers=sorted(change,key=lambda r:abs(r['rise'])+abs(r['fall']),reverse=True)[:7]
