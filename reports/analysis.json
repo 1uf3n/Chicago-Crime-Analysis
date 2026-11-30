@@ -20933,6 +20933,5118 @@
       "adjusted_arrest_rate": 0.1265474439629615
     }
   ],
+  "area_profile": [
+    {
+      "community_area": 1,
+      "community_name": "Rogers Park",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 7273,
+      "share": 0.2755759321006366,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.265180012986375
+    },
+    {
+      "community_area": 1,
+      "community_name": "Rogers Park",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 5071,
+      "share": 0.1921415580478933,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.0648155011040414
+    },
+    {
+      "community_area": 1,
+      "community_name": "Rogers Park",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 2892,
+      "share": 0.10957866020006063,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 0.9661970586146674
+    },
+    {
+      "community_area": 2,
+      "community_name": "West Ridge",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 5510,
+      "share": 0.2313862176122286,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.0623032845139793
+    },
+    {
+      "community_area": 2,
+      "community_name": "West Ridge",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 4092,
+      "share": 0.17183891151891822,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9523017224237408
+    },
+    {
+      "community_area": 2,
+      "community_name": "West Ridge",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 2883,
+      "share": 0.12106832402469239,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.067505829606781
+    },
+    {
+      "community_area": 3,
+      "community_name": "Uptown",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 8077,
+      "share": 0.29997028894005795,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.3771754708902333
+    },
+    {
+      "community_area": 3,
+      "community_name": "Uptown",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 4759,
+      "share": 0.17674366783034984,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9794830391706802
+    },
+    {
+      "community_area": 3,
+      "community_name": "Uptown",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 2552,
+      "share": 0.09477828121518235,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 0.835696442751472
+    },
+    {
+      "community_area": 4,
+      "community_name": "Lincoln Square",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 4055,
+      "share": 0.3042466986794718,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.3968086372861683
+    },
+    {
+      "community_area": 4,
+      "community_name": "Lincoln Square",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 2023,
+      "share": 0.15178571428571427,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.84117034888044
+    },
+    {
+      "community_area": 4,
+      "community_name": "Lincoln Square",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 1459,
+      "share": 0.10946878751500601,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 0.9652282690261832
+    },
+    {
+      "community_area": 5,
+      "community_name": "North Center",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 2684,
+      "share": 0.3069884479011781,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.4093961164955537
+    },
+    {
+      "community_area": 5,
+      "community_name": "North Center",
+      "rank_in_area": 2,
+      "primary_type": "DECEPTIVE PRACTICE",
+      "incidents": 1173,
+      "share": 0.13416447443669222,
+      "city_share": 0.07080400081810762,
+      "location_quotient": 1.8948713757200655
+    },
+    {
+      "community_area": 5,
+      "community_name": "North Center",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 991,
+      "share": 0.11334782111403409,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 0.9994311954609995
+    },
+    {
+      "community_area": 6,
+      "community_name": "Lake View",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 15294,
+      "share": 0.38875473424671464,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.7847883738379524
+    },
+    {
+      "community_area": 6,
+      "community_name": "Lake View",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 4933,
+      "share": 0.12539081365496554,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.6948943447339739
+    },
+    {
+      "community_area": 6,
+      "community_name": "Lake View",
+      "rank_in_area": 3,
+      "primary_type": "DECEPTIVE PRACTICE",
+      "incidents": 4426,
+      "share": 0.11250349508146718,
+      "city_share": 0.07080400081810762,
+      "location_quotient": 1.5889426272744636
+    },
+    {
+      "community_area": 7,
+      "community_name": "Lincoln Park",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 10552,
+      "share": 0.4240987098589285,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.9470539649699132
+    },
+    {
+      "community_area": 7,
+      "community_name": "Lincoln Park",
+      "rank_in_area": 2,
+      "primary_type": "DECEPTIVE PRACTICE",
+      "incidents": 2668,
+      "share": 0.10723041678389132,
+      "city_share": 0.07080400081810762,
+      "location_quotient": 1.5144683286946112
+    },
+    {
+      "community_area": 7,
+      "community_name": "Lincoln Park",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 2245,
+      "share": 0.09022949238374664,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 0.79558802765342
+    },
+    {
+      "community_area": 8,
+      "community_name": "Near North Side",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 26643,
+      "share": 0.3862199930418648,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.7731512766283968
+    },
+    {
+      "community_area": 8,
+      "community_name": "Near North Side",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 9496,
+      "share": 0.1376551084309405,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.7628609591418383
+    },
+    {
+      "community_area": 8,
+      "community_name": "Near North Side",
+      "rank_in_area": 3,
+      "primary_type": "DECEPTIVE PRACTICE",
+      "incidents": 7668,
+      "share": 0.11115621013568364,
+      "city_share": 0.07080400081810762,
+      "location_quotient": 1.5699142541568956
+    },
+    {
+      "community_area": 9,
+      "community_name": "Edison Park",
+      "rank_in_area": 1,
+      "primary_type": "DECEPTIVE PRACTICE",
+      "incidents": 410,
+      "share": 0.2236770321876705,
+      "city_share": 0.07080400081810762,
+      "location_quotient": 3.1591015988247193
+    },
+    {
+      "community_area": 9,
+      "community_name": "Edison Park",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 343,
+      "share": 0.18712493180578288,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.8590979692873114
+    },
+    {
+      "community_area": 9,
+      "community_name": "Edison Park",
+      "rank_in_area": 3,
+      "primary_type": "BATTERY",
+      "incidents": 255,
+      "share": 0.13911620294599017,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.7709580939002395
+    },
+    {
+      "community_area": 10,
+      "community_name": "Norwood Park",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 1917,
+      "share": 0.23690064260998517,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.0876202279679752
+    },
+    {
+      "community_area": 10,
+      "community_name": "Norwood Park",
+      "rank_in_area": 2,
+      "primary_type": "DECEPTIVE PRACTICE",
+      "incidents": 1424,
+      "share": 0.175976272862086,
+      "city_share": 0.07080400081810762,
+      "location_quotient": 2.485400130342371
+    },
+    {
+      "community_area": 10,
+      "community_name": "Norwood Park",
+      "rank_in_area": 3,
+      "primary_type": "BATTERY",
+      "incidents": 1169,
+      "share": 0.1444636678200692,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.8005928254355663
+    },
+    {
+      "community_area": 11,
+      "community_name": "Jefferson Park",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 1547,
+      "share": 0.22854188210961737,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.0492448276280668
+    },
+    {
+      "community_area": 11,
+      "community_name": "Jefferson Park",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 1089,
+      "share": 0.1608804845619737,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.8915720030958566
+    },
+    {
+      "community_area": 11,
+      "community_name": "Jefferson Park",
+      "rank_in_area": 3,
+      "primary_type": "DECEPTIVE PRACTICE",
+      "incidents": 918,
+      "share": 0.13561825971339933,
+      "city_share": 0.07080400081810762,
+      "location_quotient": 1.9154039058018306
+    },
+    {
+      "community_area": 12,
+      "community_name": "Forest Glen",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 785,
+      "share": 0.2264858626658973,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.0398055609741268
+    },
+    {
+      "community_area": 12,
+      "community_name": "Forest Glen",
+      "rank_in_area": 2,
+      "primary_type": "DECEPTIVE PRACTICE",
+      "incidents": 702,
+      "share": 0.20253894979803808,
+      "city_share": 0.07080400081810762,
+      "location_quotient": 2.8605579834161037
+    },
+    {
+      "community_area": 12,
+      "community_name": "Forest Glen",
+      "rank_in_area": 3,
+      "primary_type": "BATTERY",
+      "incidents": 368,
+      "share": 0.10617426428159261,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.5883995298777404
+    },
+    {
+      "community_area": 13,
+      "community_name": "North Park",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 1668,
+      "share": 0.27479406919275123,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.2615904494261192
+    },
+    {
+      "community_area": 13,
+      "community_name": "North Park",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 1007,
+      "share": 0.1658978583196046,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9193774263797998
+    },
+    {
+      "community_area": 13,
+      "community_name": "North Park",
+      "rank_in_area": 3,
+      "primary_type": "DECEPTIVE PRACTICE",
+      "incidents": 659,
+      "share": 0.1085667215815486,
+      "city_share": 0.07080400081810762,
+      "location_quotient": 1.5333416237375028
+    },
+    {
+      "community_area": 14,
+      "community_name": "Albany Park",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 3426,
+      "share": 0.22421465968586388,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.0293783781869013
+    },
+    {
+      "community_area": 14,
+      "community_name": "Albany Park",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 2855,
+      "share": 0.1868455497382199,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.035465933007428
+    },
+    {
+      "community_area": 14,
+      "community_name": "Albany Park",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 2024,
+      "share": 0.1324607329842932,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.1679570671671358
+    },
+    {
+      "community_area": 15,
+      "community_name": "Portage Park",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 4837,
+      "share": 0.23602029862398752,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.0835785338797184
+    },
+    {
+      "community_area": 15,
+      "community_name": "Portage Park",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 3396,
+      "share": 0.16570703620571875,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.918319923011536
+    },
+    {
+      "community_area": 15,
+      "community_name": "Portage Park",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 2172,
+      "share": 0.10598223870401093,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 0.9344860314431574
+    },
+    {
+      "community_area": 16,
+      "community_name": "Irving Park",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 3982,
+      "share": 0.23709437332539446,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.088509653351277
+    },
+    {
+      "community_area": 16,
+      "community_name": "Irving Park",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 2767,
+      "share": 0.16475141411134267,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9130240295586708
+    },
+    {
+      "community_area": 16,
+      "community_name": "Irving Park",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 1945,
+      "share": 0.11580827627270021,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.021125971914884
+    },
+    {
+      "community_area": 17,
+      "community_name": "Dunning",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 2024,
+      "share": 0.18995776630689817,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.8721036246200873
+    },
+    {
+      "community_area": 17,
+      "community_name": "Dunning",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 1832,
+      "share": 0.17193805725011732,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9528511710309118
+    },
+    {
+      "community_area": 17,
+      "community_name": "Dunning",
+      "rank_in_area": 3,
+      "primary_type": "DECEPTIVE PRACTICE",
+      "incidents": 1477,
+      "share": 0.13862036602534022,
+      "city_share": 0.07080400081810762,
+      "location_quotient": 1.9578041413429432
+    },
+    {
+      "community_area": 18,
+      "community_name": "Montclare",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 955,
+      "share": 0.22396810506566603,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.0282464361656733
+    },
+    {
+      "community_area": 18,
+      "community_name": "Montclare",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 680,
+      "share": 0.15947467166979362,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.8837812295929576
+    },
+    {
+      "community_area": 18,
+      "community_name": "Montclare",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 540,
+      "share": 0.12664165103189493,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.116647990600768
+    },
+    {
+      "community_area": 19,
+      "community_name": "Belmont Cragin",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 5596,
+      "share": 0.19453521518459294,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.8931188736165468
+    },
+    {
+      "community_area": 19,
+      "community_name": "Belmont Cragin",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 5404,
+      "share": 0.18786066884516442,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.041091548681222
+    },
+    {
+      "community_area": 19,
+      "community_name": "Belmont Cragin",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 3046,
+      "share": 0.10588889661405826,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 0.9336629984493925
+    },
+    {
+      "community_area": 20,
+      "community_name": "Hermosa",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 1706,
+      "share": 0.18669293061939154,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.034620144073767
+    },
+    {
+      "community_area": 20,
+      "community_name": "Hermosa",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 1649,
+      "share": 0.18045524184723133,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.8284771586669785
+    },
+    {
+      "community_area": 20,
+      "community_name": "Hermosa",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 1009,
+      "share": 0.11041803458087109,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 0.9735981443400715
+    },
+    {
+      "community_area": 21,
+      "community_name": "Avondale",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 4391,
+      "share": 0.31124184859654097,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.4289236474594345
+    },
+    {
+      "community_area": 21,
+      "community_name": "Avondale",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 2064,
+      "share": 0.1462999716472923,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.8107693057338913
+    },
+    {
+      "community_area": 21,
+      "community_name": "Avondale",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 1537,
+      "share": 0.10894527927417068,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 0.9606122961576323
+    },
+    {
+      "community_area": 22,
+      "community_name": "Logan Square",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 10360,
+      "share": 0.3373164458047081,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.5486331554087578
+    },
+    {
+      "community_area": 22,
+      "community_name": "Logan Square",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 3876,
+      "share": 0.12620063165434833,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.6993822169443206
+    },
+    {
+      "community_area": 22,
+      "community_name": "Logan Square",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 3377,
+      "share": 0.10995343991143815,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 0.9695016350175939
+    },
+    {
+      "community_area": 23,
+      "community_name": "Humboldt Park",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 8371,
+      "share": 0.18845963348192174,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.0444109077845418
+    },
+    {
+      "community_area": 23,
+      "community_name": "Humboldt Park",
+      "rank_in_area": 2,
+      "primary_type": "NARCOTICS",
+      "incidents": 6193,
+      "share": 0.13942545814759782,
+      "city_share": 0.025967501849083863,
+      "location_quotient": 5.36922877517834
+    },
+    {
+      "community_area": 23,
+      "community_name": "Humboldt Park",
+      "rank_in_area": 3,
+      "primary_type": "THEFT",
+      "incidents": 6105,
+      "share": 0.137444279346211,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.631012127229744
+    },
+    {
+      "community_area": 24,
+      "community_name": "West Town",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 15563,
+      "share": 0.33013024479232955,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.5156410220941419
+    },
+    {
+      "community_area": 24,
+      "community_name": "West Town",
+      "rank_in_area": 2,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 5337,
+      "share": 0.11321114929362353,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 0.9982261076214958
+    },
+    {
+      "community_area": 24,
+      "community_name": "West Town",
+      "rank_in_area": 3,
+      "primary_type": "BATTERY",
+      "incidents": 5324,
+      "share": 0.11293538670400068,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.6258685086524814
+    },
+    {
+      "community_area": 25,
+      "community_name": "Austin",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 18503,
+      "share": 0.21971406179495095,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.2176175793863362
+    },
+    {
+      "community_area": 25,
+      "community_name": "Austin",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 12212,
+      "share": 0.14501151827487116,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.665753620701449
+    },
+    {
+      "community_area": 25,
+      "community_name": "Austin",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 9603,
+      "share": 0.1140309212244995,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.0054543510303962
+    },
+    {
+      "community_area": 26,
+      "community_name": "West Garfield Park",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 5763,
+      "share": 0.20995300375241358,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.1635234728511985
+    },
+    {
+      "community_area": 26,
+      "community_name": "West Garfield Park",
+      "rank_in_area": 2,
+      "primary_type": "NARCOTICS",
+      "incidents": 4047,
+      "share": 0.14743706510255383,
+      "city_share": 0.025967501849083863,
+      "location_quotient": 5.677753137726471
+    },
+    {
+      "community_area": 26,
+      "community_name": "West Garfield Park",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 2874,
+      "share": 0.10470326787861124,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 0.9232088553278534
+    },
+    {
+      "community_area": 27,
+      "community_name": "East Garfield Park",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 5714,
+      "share": 0.21906989226699383,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.2140477025430525
+    },
+    {
+      "community_area": 27,
+      "community_name": "East Garfield Park",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 3499,
+      "share": 0.13414867921634782,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.6158818965767436
+    },
+    {
+      "community_area": 27,
+      "community_name": "East Garfield Park",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 3041,
+      "share": 0.11658934938465668,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.0280129930005364
+    },
+    {
+      "community_area": 28,
+      "community_name": "Near West Side",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 19388,
+      "share": 0.3050922137596777,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.400690430489228
+    },
+    {
+      "community_area": 28,
+      "community_name": "Near West Side",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 9072,
+      "share": 0.14275822999937055,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.7911415820601151
+    },
+    {
+      "community_area": 28,
+      "community_name": "Near West Side",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 6843,
+      "share": 0.10768238182161516,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 0.949476845133105
+    },
+    {
+      "community_area": 29,
+      "community_name": "North Lawndale",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 10546,
+      "share": 0.2296252748927646,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.2725438194383023
+    },
+    {
+      "community_area": 29,
+      "community_name": "North Lawndale",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 5586,
+      "share": 0.12162780064014632,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.5583980473926485
+    },
+    {
+      "community_area": 29,
+      "community_name": "North Lawndale",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 5202,
+      "share": 0.11326670585929845,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 0.9987159711610193
+    },
+    {
+      "community_area": 30,
+      "community_name": "South Lawndale",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 6023,
+      "share": 0.22945636024229493,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.2716077234681695
+    },
+    {
+      "community_area": 30,
+      "community_name": "South Lawndale",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 4047,
+      "share": 0.15417730199245686,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.7078340965777331
+    },
+    {
+      "community_area": 30,
+      "community_name": "South Lawndale",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 3177,
+      "share": 0.12103318221646539,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.0671959708105396
+    },
+    {
+      "community_area": 31,
+      "community_name": "Lower West Side",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 4162,
+      "share": 0.2267625585703389,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.0410758828244646
+    },
+    {
+      "community_area": 31,
+      "community_name": "Lower West Side",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 3355,
+      "share": 0.18279394137517707,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.0130126156033117
+    },
+    {
+      "community_area": 31,
+      "community_name": "Lower West Side",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 2186,
+      "share": 0.11910210308379644,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.0501689057366423
+    },
+    {
+      "community_area": 32,
+      "community_name": "Loop",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 20562,
+      "share": 0.39366671772093736,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.8073394844096715
+    },
+    {
+      "community_area": 32,
+      "community_name": "Loop",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 6948,
+      "share": 0.1330219022821259,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.7371845267386066
+    },
+    {
+      "community_area": 32,
+      "community_name": "Loop",
+      "rank_in_area": 3,
+      "primary_type": "DECEPTIVE PRACTICE",
+      "incidents": 5313,
+      "share": 0.1017192525654771,
+      "city_share": 0.07080400081810762,
+      "location_quotient": 1.4366314246392575
+    },
+    {
+      "community_area": 33,
+      "community_name": "Near South Side",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 3622,
+      "share": 0.2283300762781315,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.0482724186713515
+    },
+    {
+      "community_area": 33,
+      "community_name": "Near South Side",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 2572,
+      "share": 0.16213830927315137,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.8985426515268423
+    },
+    {
+      "community_area": 33,
+      "community_name": "Near South Side",
+      "rank_in_area": 3,
+      "primary_type": "MOTOR VEHICLE THEFT",
+      "incidents": 1672,
+      "share": 0.10540250898316839,
+      "city_share": 0.0774990128950814,
+      "location_quotient": 1.3600496967085618
+    },
+    {
+      "community_area": 34,
+      "community_name": "Armour Square",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 1801,
+      "share": 0.24259159482758622,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.1137476148761323
+    },
+    {
+      "community_area": 34,
+      "community_name": "Armour Square",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 1216,
+      "share": 0.16379310344827586,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9077132365200691
+    },
+    {
+      "community_area": 34,
+      "community_name": "Armour Square",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 848,
+      "share": 0.11422413793103449,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.0071580168097414
+    },
+    {
+      "community_area": 35,
+      "community_name": "Douglas",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 4078,
+      "share": 0.21930626512503362,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.006843744458635
+    },
+    {
+      "community_area": 35,
+      "community_name": "Douglas",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 3346,
+      "share": 0.17994084431298737,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9972012419013419
+    },
+    {
+      "community_area": 35,
+      "community_name": "Douglas",
+      "rank_in_area": 3,
+      "primary_type": "MOTOR VEHICLE THEFT",
+      "incidents": 2189,
+      "share": 0.11771981715514923,
+      "city_share": 0.0774990128950814,
+      "location_quotient": 1.5189847297089962
+    },
+    {
+      "community_area": 36,
+      "community_name": "Oakland",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 940,
+      "share": 0.17649267743146826,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9780920935050332
+    },
+    {
+      "community_area": 36,
+      "community_name": "Oakland",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 920,
+      "share": 0.17273751408186255,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.7930447649888224
+    },
+    {
+      "community_area": 36,
+      "community_name": "Oakland",
+      "rank_in_area": 3,
+      "primary_type": "MOTOR VEHICLE THEFT",
+      "incidents": 735,
+      "share": 0.13800225309800976,
+      "city_share": 0.0774990128950814,
+      "location_quotient": 1.7806969139702202
+    },
+    {
+      "community_area": 37,
+      "community_name": "Fuller Park",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 915,
+      "share": 0.19969445656918378,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.1066723669765002
+    },
+    {
+      "community_area": 37,
+      "community_name": "Fuller Park",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 687,
+      "share": 0.14993452640768223,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.6883553459171596
+    },
+    {
+      "community_area": 37,
+      "community_name": "Fuller Park",
+      "rank_in_area": 3,
+      "primary_type": "ASSAULT",
+      "incidents": 516,
+      "share": 0.11261457878655609,
+      "city_share": 0.08952655420364578,
+      "location_quotient": 1.257890240368149
+    },
+    {
+      "community_area": 38,
+      "community_name": "Grand Boulevard",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 4284,
+      "share": 0.1839337082993431,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.0193290080632664
+    },
+    {
+      "community_area": 38,
+      "community_name": "Grand Boulevard",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 4172,
+      "share": 0.17912498389936027,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.8223698917698529
+    },
+    {
+      "community_area": 38,
+      "community_name": "Grand Boulevard",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 3114,
+      "share": 0.13369971233523678,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.178881623119731
+    },
+    {
+      "community_area": 39,
+      "community_name": "Kenwood",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 2812,
+      "share": 0.227140549273021,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.0428112531032938
+    },
+    {
+      "community_area": 39,
+      "community_name": "Kenwood",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 2035,
+      "share": 0.16437802907915994,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9109547938650094
+    },
+    {
+      "community_area": 39,
+      "community_name": "Kenwood",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 1670,
+      "share": 0.13489499192245558,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.1894208615014057
+    },
+    {
+      "community_area": 40,
+      "community_name": "Washington Park",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 3692,
+      "share": 0.23453182568923897,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.299735080913022
+    },
+    {
+      "community_area": 40,
+      "community_name": "Washington Park",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 2118,
+      "share": 0.13454453055520263,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.6176992657432574
+    },
+    {
+      "community_area": 40,
+      "community_name": "Washington Park",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 1929,
+      "share": 0.12253843221954008,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.080468337189132
+    },
+    {
+      "community_area": 41,
+      "community_name": "Hyde Park",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 5013,
+      "share": 0.33796265084608645,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.551599908333844
+    },
+    {
+      "community_area": 41,
+      "community_name": "Hyde Park",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 1738,
+      "share": 0.11717117238589632,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.6493425051124914
+    },
+    {
+      "community_area": 41,
+      "community_name": "Hyde Park",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 1557,
+      "share": 0.10496865098092092,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 0.9255488398867949
+    },
+    {
+      "community_area": 42,
+      "community_name": "Woodlawn",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 4754,
+      "share": 0.20256508585794025,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.122580901265731
+    },
+    {
+      "community_area": 42,
+      "community_name": "Woodlawn",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 4098,
+      "share": 0.17461331969832544,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.8016566628280348
+    },
+    {
+      "community_area": 42,
+      "community_name": "Woodlawn",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 2928,
+      "share": 0.12476032212706123,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.1000595923595557
+    },
+    {
+      "community_area": 43,
+      "community_name": "South Shore",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 12384,
+      "share": 0.2207329245686582,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.2232639418180955
+    },
+    {
+      "community_area": 43,
+      "community_name": "South Shore",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 8570,
+      "share": 0.1527520319406816,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.7012906253505158
+    },
+    {
+      "community_area": 43,
+      "community_name": "South Shore",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 7423,
+      "share": 0.13230785683730215,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.1666090995675555
+    },
+    {
+      "community_area": 44,
+      "community_name": "Chatham",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 7798,
+      "share": 0.20073622158725254,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.112445649711467
+    },
+    {
+      "community_area": 44,
+      "community_name": "Chatham",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 6826,
+      "share": 0.1757149844260818,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.8067144492027187
+    },
+    {
+      "community_area": 44,
+      "community_name": "Chatham",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 4958,
+      "share": 0.12762890313280303,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.125352970879474
+    },
+    {
+      "community_area": 45,
+      "community_name": "Avalon Park",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 1381,
+      "share": 0.17696053305996925,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9806848690116338
+    },
+    {
+      "community_area": 45,
+      "community_name": "Avalon Park",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 1246,
+      "share": 0.15966171194259354,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.7330132397599562
+    },
+    {
+      "community_area": 45,
+      "community_name": "Avalon Park",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 966,
+      "share": 0.12378267555099949,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.0914393076761058
+    },
+    {
+      "community_area": 46,
+      "community_name": "South Chicago",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 5719,
+      "share": 0.21462883734894544,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.1894361392454678
+    },
+    {
+      "community_area": 46,
+      "community_name": "South Chicago",
+      "rank_in_area": 2,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 3836,
+      "share": 0.1439615702169181,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.269364358381325
+    },
+    {
+      "community_area": 46,
+      "community_name": "South Chicago",
+      "rank_in_area": 3,
+      "primary_type": "THEFT",
+      "incidents": 3808,
+      "share": 0.14291075583577273,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.656108937184569
+    },
+    {
+      "community_area": 47,
+      "community_name": "Burnside",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 402,
+      "share": 0.18542435424354242,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.027589911764514
+    },
+    {
+      "community_area": 47,
+      "community_name": "Burnside",
+      "rank_in_area": 2,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 337,
+      "share": 0.15544280442804428,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.3705988022393096
+    },
+    {
+      "community_area": 47,
+      "community_name": "Burnside",
+      "rank_in_area": 3,
+      "primary_type": "THEFT",
+      "incidents": 283,
+      "share": 0.1305350553505535,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.5992916063630688
+    },
+    {
+      "community_area": 48,
+      "community_name": "Calumet Heights",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 1538,
+      "share": 0.16650427628017755,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.7644277234976842
+    },
+    {
+      "community_area": 48,
+      "community_name": "Calumet Heights",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 1430,
+      "share": 0.15481216845296092,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.8579424378725666
+    },
+    {
+      "community_area": 48,
+      "community_name": "Calumet Heights",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 1224,
+      "share": 0.1325105553751218,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.1683963702885998
+    },
+    {
+      "community_area": 49,
+      "community_name": "Roseland",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 7656,
+      "share": 0.19685282320271522,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.0909245231065343
+    },
+    {
+      "community_area": 49,
+      "community_name": "Roseland",
+      "rank_in_area": 2,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 5433,
+      "share": 0.13969453872261647,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.231740305748419
+    },
+    {
+      "community_area": 49,
+      "community_name": "Roseland",
+      "rank_in_area": 3,
+      "primary_type": "THEFT",
+      "incidents": 5418,
+      "share": 0.13930885529157666,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.639572469204421
+    },
+    {
+      "community_area": 50,
+      "community_name": "Pullman",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 1438,
+      "share": 0.20319344354952665,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.9328691427771552
+    },
+    {
+      "community_area": 50,
+      "community_name": "Pullman",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 1270,
+      "share": 0.1794545711459658,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9945063995607459
+    },
+    {
+      "community_area": 50,
+      "community_name": "Pullman",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 831,
+      "share": 0.11742263671047054,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.0353604068283044
+    },
+    {
+      "community_area": 51,
+      "community_name": "South Deering",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 2207,
+      "share": 0.1826230864708316,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.8384298191483642
+    },
+    {
+      "community_area": 51,
+      "community_name": "South Deering",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 2144,
+      "share": 0.1774100124120811,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9831758063518815
+    },
+    {
+      "community_area": 51,
+      "community_name": "South Deering",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 1689,
+      "share": 0.1397600330988829,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.2323177947740094
+    },
+    {
+      "community_area": 52,
+      "community_name": "East Side",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 1616,
+      "share": 0.19183285849952517,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.0631047412474763
+    },
+    {
+      "community_area": 52,
+      "community_name": "East Side",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 1302,
+      "share": 0.15455840455840456,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.7095837535439982
+    },
+    {
+      "community_area": 52,
+      "community_name": "East Side",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 1231,
+      "share": 0.1461301044634378,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.2884851562325415
+    },
+    {
+      "community_area": 53,
+      "community_name": "West Pullman",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 4571,
+      "share": 0.18953435336069993,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.0503668206952845
+    },
+    {
+      "community_area": 53,
+      "community_name": "West Pullman",
+      "rank_in_area": 2,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 3454,
+      "share": 0.14321847659327444,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.2628122170051757
+    },
+    {
+      "community_area": 53,
+      "community_name": "West Pullman",
+      "rank_in_area": 3,
+      "primary_type": "THEFT",
+      "incidents": 3200,
+      "share": 0.13268648671061906,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.6091689129018452
+    },
+    {
+      "community_area": 54,
+      "community_name": "Riverdale",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 2005,
+      "share": 0.25106436263461057,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.391355560057981
+    },
+    {
+      "community_area": 54,
+      "community_name": "Riverdale",
+      "rank_in_area": 2,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 1172,
+      "share": 0.14675682444277485,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.294011186570063
+    },
+    {
+      "community_area": 54,
+      "community_name": "Riverdale",
+      "rank_in_area": 3,
+      "primary_type": "ASSAULT",
+      "incidents": 1133,
+      "share": 0.1418732782369146,
+      "city_share": 0.08952655420364578,
+      "location_quotient": 1.5847061187476945
+    },
+    {
+      "community_area": 55,
+      "community_name": "Hegewisch",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 874,
+      "share": 0.18532654792196776,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.8508415176874352
+    },
+    {
+      "community_area": 55,
+      "community_name": "Hegewisch",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 845,
+      "share": 0.17917726887192537,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9929696380038523
+    },
+    {
+      "community_area": 55,
+      "community_name": "Hegewisch",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 661,
+      "share": 0.14016115351993214,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.2358546273129405
+    },
+    {
+      "community_area": 56,
+      "community_name": "Garfield Ridge",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 2593,
+      "share": 0.19471352406698206,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.8939374967539777
+    },
+    {
+      "community_area": 56,
+      "community_name": "Garfield Ridge",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 1813,
+      "share": 0.13614177367274913,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.7544743179318193
+    },
+    {
+      "community_area": 56,
+      "community_name": "Garfield Ridge",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 1787,
+      "share": 0.13418938199294136,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.183199228227361
+    },
+    {
+      "community_area": 57,
+      "community_name": "Archer Heights",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 1788,
+      "share": 0.2774243599689682,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.2736662185001646
+    },
+    {
+      "community_area": 57,
+      "community_name": "Archer Heights",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 926,
+      "share": 0.14367726920093096,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.7962347394066371
+    },
+    {
+      "community_area": 57,
+      "community_name": "Archer Heights",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 602,
+      "share": 0.09340574088440652,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 0.8235942284334248
+    },
+    {
+      "community_area": 58,
+      "community_name": "Brighton Park",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 2949,
+      "share": 0.2102224123182207,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.1650164888333534
+    },
+    {
+      "community_area": 58,
+      "community_name": "Brighton Park",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 2325,
+      "share": 0.1657399486740804,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.7609186652020754
+    },
+    {
+      "community_area": 58,
+      "community_name": "Brighton Park",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 1741,
+      "share": 0.1241089250071286,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.0943159742123736
+    },
+    {
+      "community_area": 59,
+      "community_name": "Mckinley Park",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 1607,
+      "share": 0.2618116650374715,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.2019877180389205
+    },
+    {
+      "community_area": 59,
+      "community_name": "Mckinley Park",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 977,
+      "share": 0.1591723688497882,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.8821059193058982
+    },
+    {
+      "community_area": 59,
+      "community_name": "Mckinley Park",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 730,
+      "share": 0.11893124796350603,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.048662410636479
+    },
+    {
+      "community_area": 60,
+      "community_name": "Bridgeport",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 2283,
+      "share": 0.2180515759312321,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.0010834167028422
+    },
+    {
+      "community_area": 60,
+      "community_name": "Bridgeport",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 1604,
+      "share": 0.15319961795606496,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.8490059600858099
+    },
+    {
+      "community_area": 60,
+      "community_name": "Bridgeport",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 1414,
+      "share": 0.13505253104106973,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.190809944309535
+    },
+    {
+      "community_area": 61,
+      "community_name": "New City",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 5713,
+      "share": 0.2178289548938117,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.2071706408376701
+    },
+    {
+      "community_area": 61,
+      "community_name": "New City",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 4116,
+      "share": 0.15693750714912114,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.7205063077150914
+    },
+    {
+      "community_area": 61,
+      "community_name": "New City",
+      "rank_in_area": 3,
+      "primary_type": "ASSAULT",
+      "incidents": 3060,
+      "share": 0.11667365691844282,
+      "city_share": 0.08952655420364578,
+      "location_quotient": 1.3032296166905477
+    },
+    {
+      "community_area": 62,
+      "community_name": "West Elsdon",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 1041,
+      "share": 0.170070249959157,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.7807992498174526
+    },
+    {
+      "community_area": 62,
+      "community_name": "West Elsdon",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 1025,
+      "share": 0.16745629799052442,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9280140312662725
+    },
+    {
+      "community_area": 62,
+      "community_name": "West Elsdon",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 837,
+      "share": 0.13674236235909165,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.205709834909099
+    },
+    {
+      "community_area": 63,
+      "community_name": "Gage Park",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 3036,
+      "share": 0.2099875501452483,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.9640611551037864
+    },
+    {
+      "community_area": 63,
+      "community_name": "Gage Park",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 2747,
+      "share": 0.18999861668280538,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.052939688257068
+    },
+    {
+      "community_area": 63,
+      "community_name": "Gage Park",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 1608,
+      "share": 0.11121870244847143,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 0.9806579398987172
+    },
+    {
+      "community_area": 64,
+      "community_name": "Clearing",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 1257,
+      "share": 0.17824730572887124,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.8183404365461229
+    },
+    {
+      "community_area": 64,
+      "community_name": "Clearing",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 1213,
+      "share": 0.17200794100964265,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9532384548188336
+    },
+    {
+      "community_area": 64,
+      "community_name": "Clearing",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 866,
+      "share": 0.12280204197390811,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.082792685459384
+    },
+    {
+      "community_area": 65,
+      "community_name": "West Lawn",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 2638,
+      "share": 0.2359781733607657,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.0833851351287327
+    },
+    {
+      "community_area": 65,
+      "community_name": "West Lawn",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 1765,
+      "share": 0.15788532069058056,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.8749733195470782
+    },
+    {
+      "community_area": 65,
+      "community_name": "West Lawn",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 1366,
+      "share": 0.12219339833616602,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.077426041156038
+    },
+    {
+      "community_area": 66,
+      "community_name": "Chicago Lawn",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 7091,
+      "share": 0.21107935940941835,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.169765542372858
+    },
+    {
+      "community_area": 66,
+      "community_name": "Chicago Lawn",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 5030,
+      "share": 0.14972911829493363,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.6874123091404215
+    },
+    {
+      "community_area": 66,
+      "community_name": "Chicago Lawn",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 4111,
+      "share": 0.12237304280526284,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.0790100353143972
+    },
+    {
+      "community_area": 67,
+      "community_name": "West Englewood",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 7287,
+      "share": 0.22186700767263426,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.2295488355231465
+    },
+    {
+      "community_area": 67,
+      "community_name": "West Englewood",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 4259,
+      "share": 0.12967360857386434,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.5953366701107959
+    },
+    {
+      "community_area": 67,
+      "community_name": "West Englewood",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 4233,
+      "share": 0.12888198757763975,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.1364018968527116
+    },
+    {
+      "community_area": 68,
+      "community_name": "Englewood",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 8015,
+      "share": 0.23725652714463324,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.3148349082229545
+    },
+    {
+      "community_area": 68,
+      "community_name": "Englewood",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 4186,
+      "share": 0.12391214256112723,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.5688855515778708
+    },
+    {
+      "community_area": 68,
+      "community_name": "Englewood",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 3977,
+      "share": 0.11772541590195962,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.038030127042919
+    },
+    {
+      "community_area": 69,
+      "community_name": "Greater Grand Crossing",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 9345,
+      "share": 0.22131438721136767,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.2264863078775798
+    },
+    {
+      "community_area": 69,
+      "community_name": "Greater Grand Crossing",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 5829,
+      "share": 0.1380461811722913,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.6337754823396479
+    },
+    {
+      "community_area": 69,
+      "community_name": "Greater Grand Crossing",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 5197,
+      "share": 0.12307874481941977,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.0852324805340414
+    },
+    {
+      "community_area": 70,
+      "community_name": "Ashburn",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 2431,
+      "share": 0.17075226522441525,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9462797153662378
+    },
+    {
+      "community_area": 70,
+      "community_name": "Ashburn",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 2393,
+      "share": 0.1680831635878345,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.7716764576276153
+    },
+    {
+      "community_area": 70,
+      "community_name": "Ashburn",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 1684,
+      "share": 0.11828334621057807,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.0429496124802744
+    },
+    {
+      "community_area": 71,
+      "community_name": "Auburn Gresham",
+      "rank_in_area": 1,
+      "primary_type": "BATTERY",
+      "incidents": 9087,
+      "share": 0.20972097209720972,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 1.1622375932855382
+    },
+    {
+      "community_area": 71,
+      "community_name": "Auburn Gresham",
+      "rank_in_area": 2,
+      "primary_type": "THEFT",
+      "incidents": 6265,
+      "share": 0.1445913822151446,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.6638247594200987
+    },
+    {
+      "community_area": 71,
+      "community_name": "Auburn Gresham",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 5938,
+      "share": 0.13704447367813705,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.2083736662363205
+    },
+    {
+      "community_area": 72,
+      "community_name": "Beverly",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 1300,
+      "share": 0.205761316872428,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.9446583508522249
+    },
+    {
+      "community_area": 72,
+      "community_name": "Beverly",
+      "rank_in_area": 2,
+      "primary_type": "DECEPTIVE PRACTICE",
+      "incidents": 864,
+      "share": 0.13675213675213677,
+      "city_share": 0.07080400081810762,
+      "location_quotient": 1.9314182132651943
+    },
+    {
+      "community_area": 72,
+      "community_name": "Beverly",
+      "rank_in_area": 3,
+      "primary_type": "BATTERY",
+      "incidents": 809,
+      "share": 0.1280468502690725,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.7096136432914262
+    },
+    {
+      "community_area": 73,
+      "community_name": "Washington Heights",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 3382,
+      "share": 0.17415932849271332,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.7995723712317633
+    },
+    {
+      "community_area": 73,
+      "community_name": "Washington Heights",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 3309,
+      "share": 0.17040012359029816,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9443282069346338
+    },
+    {
+      "community_area": 73,
+      "community_name": "Washington Heights",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 2577,
+      "share": 0.13270508265101189,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.1701115918604112
+    },
+    {
+      "community_area": 74,
+      "community_name": "Mount Greenwood",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 690,
+      "share": 0.19198664440734559,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.8814182842926687
+    },
+    {
+      "community_area": 74,
+      "community_name": "Mount Greenwood",
+      "rank_in_area": 2,
+      "primary_type": "DECEPTIVE PRACTICE",
+      "incidents": 654,
+      "share": 0.18196994991652754,
+      "city_share": 0.07080400081810762,
+      "location_quotient": 2.570051802355073
+    },
+    {
+      "community_area": 74,
+      "community_name": "Mount Greenwood",
+      "rank_in_area": 3,
+      "primary_type": "BATTERY",
+      "incidents": 549,
+      "share": 0.15275459098497496,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.8465396970761808
+    },
+    {
+      "community_area": 75,
+      "community_name": "Morgan Park",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 2529,
+      "share": 0.20120932452860213,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 0.9237599738104579
+    },
+    {
+      "community_area": 75,
+      "community_name": "Morgan Park",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 2265,
+      "share": 0.18020526692656536,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9986666265929248
+    },
+    {
+      "community_area": 75,
+      "community_name": "Morgan Park",
+      "rank_in_area": 3,
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 1496,
+      "share": 0.1190229930782083,
+      "city_share": 0.11341233056243663,
+      "location_quotient": 1.049471362487193
+    },
+    {
+      "community_area": 76,
+      "community_name": "Ohare",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 3230,
+      "share": 0.29476181784997263,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.3532631739375849
+    },
+    {
+      "community_area": 76,
+      "community_name": "Ohare",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 1524,
+      "share": 0.13907647380908925,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.7707379218497608
+    },
+    {
+      "community_area": 76,
+      "community_name": "Ohare",
+      "rank_in_area": 3,
+      "primary_type": "DECEPTIVE PRACTICE",
+      "incidents": 1129,
+      "share": 0.10302974995437124,
+      "city_share": 0.07080400081810762,
+      "location_quotient": 1.4551402288558546
+    },
+    {
+      "community_area": 77,
+      "community_name": "Edgewater",
+      "rank_in_area": 1,
+      "primary_type": "THEFT",
+      "incidents": 6345,
+      "share": 0.3174087043521761,
+      "city_share": 0.21781559088193114,
+      "location_quotient": 1.457235926349415
+    },
+    {
+      "community_area": 77,
+      "community_name": "Edgewater",
+      "rank_in_area": 2,
+      "primary_type": "BATTERY",
+      "incidents": 3326,
+      "share": 0.1663831915957979,
+      "city_share": 0.18044586864923884,
+      "location_quotient": 0.9220670600069166
+    },
+    {
+      "community_area": 77,
+      "community_name": "Edgewater",
+      "rank_in_area": 3,
+      "primary_type": "DECEPTIVE PRACTICE",
+      "incidents": 1899,
+      "share": 0.09499749874937469,
+      "city_share": 0.07080400081810762,
+      "location_quotient": 1.3416967636252521
+    }
+  ],
+  "area_change": [
+    {
+      "community_area": 28,
+      "community_name": "Near West Side",
+      "base_n": 5679,
+      "peak_n": 8644,
+      "end_n": 8773,
+      "rise": 2965,
+      "rise_share": 0.0647054972393776,
+      "rise_pct": 0.522098961084698,
+      "fall": 129,
+      "fall_share": -0.00501321311985077,
+      "fall_pct": 0.014923646459972234
+    },
+    {
+      "community_area": 32,
+      "community_name": "Loop",
+      "base_n": 4580,
+      "peak_n": 7337,
+      "end_n": 6699,
+      "rise": 2757,
+      "rise_share": 0.060166292036750106,
+      "rise_pct": 0.6019650655021834,
+      "fall": -638,
+      "fall_share": 0.024794030778796827,
+      "fall_pct": -0.08695652173913043
+    },
+    {
+      "community_area": 8,
+      "community_name": "Near North Side",
+      "base_n": 6834,
+      "peak_n": 9365,
+      "end_n": 8778,
+      "rise": 2531,
+      "rise_share": 0.055234270999279834,
+      "rise_pct": 0.3703541117939713,
+      "fall": -587,
+      "fall_share": 0.022812062801181407,
+      "fall_pct": -0.06268019220501869
+    },
+    {
+      "community_area": 24,
+      "community_name": "West Town",
+      "base_n": 4603,
+      "peak_n": 6739,
+      "end_n": 5989,
+      "rise": 2136,
+      "rise_share": 0.046614145734674726,
+      "rise_pct": 0.46404518792092114,
+      "fall": -750,
+      "fall_share": 0.029146587906109123,
+      "fall_pct": -0.11129247662857991
+    },
+    {
+      "community_area": 6,
+      "community_name": "Lake View",
+      "base_n": 3908,
+      "peak_n": 5518,
+      "end_n": 4943,
+      "rise": 1610,
+      "rise_share": 0.03513519411649172,
+      "rise_pct": 0.4119754350051177,
+      "fall": -575,
+      "fall_share": 0.022345717394683662,
+      "fall_pct": -0.10420442189198985
+    },
+    {
+      "community_area": 22,
+      "community_name": "Logan Square",
+      "base_n": 3015,
+      "peak_n": 4324,
+      "end_n": 3951,
+      "rise": 1309,
+      "rise_share": 0.028566440433843265,
+      "rise_pct": 0.4341625207296849,
+      "fall": -373,
+      "fall_share": 0.014495569718638272,
+      "fall_pct": -0.0862627197039778
+    },
+    {
+      "community_area": 3,
+      "community_name": "Uptown",
+      "base_n": 2669,
+      "peak_n": 3959,
+      "end_n": 3555,
+      "rise": 1290,
+      "rise_share": 0.028151801497064793,
+      "rise_pct": 0.48332708879730235,
+      "fall": -404,
+      "fall_share": 0.015700295352090783,
+      "fall_pct": -0.1020459712048497
+    },
+    {
+      "community_area": 43,
+      "community_name": "South Shore",
+      "base_n": 6284,
+      "peak_n": 7401,
+      "end_n": 6982,
+      "rise": 1117,
+      "rise_share": 0.02437640486218711,
+      "rise_pct": 0.17775302355187778,
+      "fall": -419,
+      "fall_share": 0.016283227110212965,
+      "fall_pct": -0.056613971084988515
+    },
+    {
+      "community_area": 19,
+      "community_name": "Belmont Cragin",
+      "base_n": 3027,
+      "peak_n": 4123,
+      "end_n": 3539,
+      "rise": 1096,
+      "rise_share": 0.02391811972153722,
+      "rise_pct": 0.36207466138090516,
+      "fall": -584,
+      "fall_share": 0.02269547644955697,
+      "fall_pct": -0.14164443366480717
+    },
+    {
+      "community_area": 1,
+      "community_name": "Rogers Park",
+      "base_n": 2762,
+      "peak_n": 3784,
+      "end_n": 2850,
+      "rise": 1022,
+      "rise_share": 0.022303210178294744,
+      "rise_pct": 0.37002172338884864,
+      "fall": -934,
+      "fall_share": 0.0362972174724079,
+      "fall_pct": -0.24682875264270612
+    },
+    {
+      "community_area": 38,
+      "community_name": "Grand Boulevard",
+      "base_n": 2321,
+      "peak_n": 3266,
+      "end_n": 2982,
+      "rise": 945,
+      "rise_share": 0.02062283132924514,
+      "rise_pct": 0.4071520896165446,
+      "fall": -284,
+      "fall_share": 0.011036841287113321,
+      "fall_pct": -0.08695652173913043
+    },
+    {
+      "community_area": 69,
+      "community_name": "Greater Grand Crossing",
+      "base_n": 4749,
+      "peak_n": 5671,
+      "end_n": 5217,
+      "rise": 922,
+      "rise_share": 0.020120899984723828,
+      "rise_pct": 0.19414613602863762,
+      "fall": -454,
+      "fall_share": 0.017643401212498057,
+      "fall_pct": -0.08005642743784165
+    },
+    {
+      "community_area": 7,
+      "community_name": "Lincoln Park",
+      "base_n": 2433,
+      "peak_n": 3327,
+      "end_n": 3265,
+      "rise": 894,
+      "rise_share": 0.019509853130523974,
+      "rise_pct": 0.36744759556103573,
+      "fall": -62,
+      "fall_share": 0.002409451266905021,
+      "fall_pct": -0.018635407273820258
+    },
+    {
+      "community_area": 30,
+      "community_name": "South Lawndale",
+      "base_n": 2773,
+      "peak_n": 3663,
+      "end_n": 3002,
+      "rise": 890,
+      "rise_share": 0.019422560722781135,
+      "rise_pct": 0.32095203750450774,
+      "fall": -661,
+      "fall_share": 0.025687859474584174,
+      "fall_pct": -0.18045318045318046
+    },
+    {
+      "community_area": 2,
+      "community_name": "West Ridge",
+      "base_n": 2474,
+      "peak_n": 3325,
+      "end_n": 2614,
+      "rise": 851,
+      "rise_share": 0.01857145974728848,
+      "rise_pct": 0.34397736459175426,
+      "fall": -711,
+      "fall_share": 0.02763096533499145,
+      "fall_pct": -0.2138345864661654
+    },
+    {
+      "community_area": 15,
+      "community_name": "Portage Park",
+      "base_n": 2132,
+      "peak_n": 2953,
+      "end_n": 2473,
+      "rise": 821,
+      "rise_share": 0.017916766689217205,
+      "rise_pct": 0.3850844277673546,
+      "fall": -480,
+      "fall_share": 0.01865381625990984,
+      "fall_pct": -0.16254656281747376
+    },
+    {
+      "community_area": 33,
+      "community_name": "Near South Side",
+      "base_n": 1486,
+      "peak_n": 2306,
+      "end_n": 1952,
+      "rise": 820,
+      "rise_share": 0.017894943587281498,
+      "rise_pct": 0.5518169582772544,
+      "fall": -354,
+      "fall_share": 0.013757189491683508,
+      "fall_pct": -0.15351257588898526
+    },
+    {
+      "community_area": 44,
+      "community_name": "Chatham",
+      "base_n": 4554,
+      "peak_n": 5364,
+      "end_n": 4271,
+      "rise": 810,
+      "rise_share": 0.017676712567924406,
+      "rise_pct": 0.17786561264822134,
+      "fall": -1093,
+      "fall_share": 0.04247629410850303,
+      "fall_pct": -0.20376584638329603
+    },
+    {
+      "community_area": 77,
+      "community_name": "Edgewater",
+      "base_n": 1999,
+      "peak_n": 2796,
+      "end_n": 2310,
+      "rise": 797,
+      "rise_share": 0.017393012242760186,
+      "rise_pct": 0.39869934967483744,
+      "fall": -486,
+      "fall_share": 0.018886988963158713,
+      "fall_pct": -0.17381974248927037
+    },
+    {
+      "community_area": 35,
+      "community_name": "Douglas",
+      "base_n": 1909,
+      "peak_n": 2684,
+      "end_n": 2323,
+      "rise": 775,
+      "rise_share": 0.016912904000174585,
+      "rise_pct": 0.40597171293871137,
+      "fall": -361,
+      "fall_share": 0.014029224312140525,
+      "fall_pct": -0.13450074515648286
+    },
+    {
+      "community_area": 61,
+      "community_name": "New City",
+      "base_n": 3021,
+      "peak_n": 3757,
+      "end_n": 3098,
+      "rise": 736,
+      "rise_share": 0.01606180302468193,
+      "rise_pct": 0.24362793776895067,
+      "fall": -659,
+      "fall_share": 0.025610135240167885,
+      "fall_pct": -0.1754059089699228
+    },
+    {
+      "community_area": 42,
+      "community_name": "Woodlawn",
+      "base_n": 2423,
+      "peak_n": 3146,
+      "end_n": 3153,
+      "rise": 723,
+      "rise_share": 0.01577810269951771,
+      "rise_pct": 0.29839042509286007,
+      "fall": 7,
+      "fall_share": -0.0002720348204570185,
+      "fall_pct": 0.0022250476795931343
+    },
+    {
+      "community_area": 71,
+      "community_name": "Auburn Gresham",
+      "base_n": 5113,
+      "peak_n": 5828,
+      "end_n": 4970,
+      "rise": 715,
+      "rise_share": 0.015603517884032036,
+      "rise_pct": 0.13983962448660278,
+      "fall": -858,
+      "fall_share": 0.03334369656458884,
+      "fall_pct": -0.14722031571722718
+    },
+    {
+      "community_area": 31,
+      "community_name": "Lower West Side",
+      "base_n": 1823,
+      "peak_n": 2535,
+      "end_n": 2269,
+      "rise": 712,
+      "rise_share": 0.01553804857822491,
+      "rise_pct": 0.39056500274273176,
+      "fall": -266,
+      "fall_share": 0.010337323177366704,
+      "fall_pct": -0.10493096646942801
+    },
+    {
+      "community_area": 25,
+      "community_name": "Austin",
+      "base_n": 9950,
+      "peak_n": 10659,
+      "end_n": 9857,
+      "rise": 709,
+      "rise_share": 0.015472579272417781,
+      "rise_pct": 0.07125628140703517,
+      "fall": -802,
+      "fall_share": 0.03116741800093269,
+      "fall_pct": -0.07524157988554274
+    },
+    {
+      "community_area": 39,
+      "community_name": "Kenwood",
+      "base_n": 1091,
+      "peak_n": 1778,
+      "end_n": 1784,
+      "rise": 687,
+      "rise_share": 0.01499247102983218,
+      "rise_pct": 0.6296975252062328,
+      "fall": 6,
+      "fall_share": -0.000233172703248873,
+      "fall_pct": 0.003374578177727784
+    },
+    {
+      "community_area": 41,
+      "community_name": "Hyde Park",
+      "base_n": 1395,
+      "peak_n": 2077,
+      "end_n": 2041,
+      "rise": 682,
+      "rise_share": 0.014883355520153635,
+      "rise_pct": 0.4888888888888889,
+      "fall": -36,
+      "fall_share": 0.001399036219493238,
+      "fall_pct": -0.017332691381800675
+    },
+    {
+      "community_area": 14,
+      "community_name": "Albany Park",
+      "base_n": 1523,
+      "peak_n": 2190,
+      "end_n": 1759,
+      "rise": 667,
+      "rise_share": 0.014556008991117997,
+      "rise_pct": 0.43795141168745894,
+      "fall": -431,
+      "fall_share": 0.01674957251671071,
+      "fall_pct": -0.19680365296803654
+    },
+    {
+      "community_area": 46,
+      "community_name": "South Chicago",
+      "base_n": 3075,
+      "peak_n": 3739,
+      "end_n": 3069,
+      "rise": 664,
+      "rise_share": 0.01449053968531087,
+      "rise_pct": 0.2159349593495935,
+      "fall": -670,
+      "fall_share": 0.026037618529457483,
+      "fall_pct": -0.17919229740572346
+    },
+    {
+      "community_area": 56,
+      "community_name": "Garfield Ridge",
+      "base_n": 1316,
+      "peak_n": 1961,
+      "end_n": 1475,
+      "rise": 645,
+      "rise_share": 0.014075900748532396,
+      "rise_pct": 0.49012158054711247,
+      "fall": -486,
+      "fall_share": 0.018886988963158713,
+      "fall_pct": -0.24783273839877615
+    },
+    {
+      "community_area": 73,
+      "community_name": "Washington Heights",
+      "base_n": 2146,
+      "peak_n": 2725,
+      "end_n": 2083,
+      "rise": 579,
+      "rise_share": 0.012635576020775594,
+      "rise_pct": 0.26980428704566634,
+      "fall": -642,
+      "fall_share": 0.02494947924762941,
+      "fall_pct": -0.23559633027522936
+    },
+    {
+      "community_area": 23,
+      "community_name": "Humboldt Park",
+      "base_n": 5154,
+      "peak_n": 5720,
+      "end_n": 5264,
+      "rise": 566,
+      "rise_share": 0.012351875695611374,
+      "rise_pct": 0.10981761738455569,
+      "fall": -456,
+      "fall_share": 0.017721125446914347,
+      "fall_pct": -0.07972027972027972
+    },
+    {
+      "community_area": 40,
+      "community_name": "Washington Park",
+      "base_n": 1633,
+      "peak_n": 2184,
+      "end_n": 2047,
+      "rise": 551,
+      "rise_share": 0.012024529166575737,
+      "rise_pct": 0.33741579914268216,
+      "fall": -137,
+      "fall_share": 0.005324110057515934,
+      "fall_pct": -0.06272893772893773
+    },
+    {
+      "community_area": 65,
+      "community_name": "West Lawn",
+      "base_n": 1033,
+      "peak_n": 1578,
+      "end_n": 1436,
+      "rise": 545,
+      "rise_share": 0.011893590554961482,
+      "rise_pct": 0.5275895450145208,
+      "fall": -142,
+      "fall_share": 0.005518420643556661,
+      "fall_pct": -0.08998732572877059
+    },
+    {
+      "community_area": 49,
+      "community_name": "Roseland",
+      "base_n": 4602,
+      "peak_n": 5146,
+      "end_n": 4411,
+      "rise": 544,
+      "rise_share": 0.011871767453025773,
+      "rise_pct": 0.11820947414167753,
+      "fall": -735,
+      "fall_share": 0.028563656147986942,
+      "fall_pct": -0.14282938204430626
+    },
+    {
+      "community_area": 70,
+      "community_name": "Ashburn",
+      "base_n": 1493,
+      "peak_n": 2029,
+      "end_n": 1615,
+      "rise": 536,
+      "rise_share": 0.0116971826375401,
+      "rise_pct": 0.35900870730073675,
+      "fall": -414,
+      "fall_share": 0.01608891652417224,
+      "fall_pct": -0.20404139970428783
+    },
+    {
+      "community_area": 16,
+      "community_name": "Irving Park",
+      "base_n": 1829,
+      "peak_n": 2354,
+      "end_n": 1846,
+      "rise": 525,
+      "rise_share": 0.011457128516247299,
+      "rise_pct": 0.2870420995079278,
+      "fall": -508,
+      "fall_share": 0.019741955541737913,
+      "fall_pct": -0.21580288870008496
+    },
+    {
+      "community_area": 21,
+      "community_name": "Avondale",
+      "base_n": 1317,
+      "peak_n": 1826,
+      "end_n": 1842,
+      "rise": 509,
+      "rise_share": 0.011107958885275953,
+      "rise_pct": 0.38648443432042523,
+      "fall": 16,
+      "fall_share": -0.000621793875330328,
+      "fall_pct": 0.008762322015334063
+    },
+    {
+      "community_area": 63,
+      "community_name": "Gage Park",
+      "base_n": 1424,
+      "peak_n": 1929,
+      "end_n": 1941,
+      "rise": 505,
+      "rise_share": 0.011020666477533117,
+      "rise_pct": 0.35463483146067415,
+      "fall": 12,
+      "fall_share": -0.000466345406497746,
+      "fall_pct": 0.006220839813374806
+    },
+    {
+      "community_area": 51,
+      "community_name": "South Deering",
+      "base_n": 1250,
+      "peak_n": 1732,
+      "end_n": 1368,
+      "rise": 482,
+      "rise_share": 0.010518735133011806,
+      "rise_pct": 0.3856,
+      "fall": -364,
+      "fall_share": 0.014145810663764961,
+      "fall_pct": -0.21016166281755197
+    },
+    {
+      "community_area": 58,
+      "community_name": "Brighton Park",
+      "base_n": 1476,
+      "peak_n": 1947,
+      "end_n": 1737,
+      "rise": 471,
+      "rise_share": 0.010278681011719006,
+      "rise_pct": 0.31910569105691056,
+      "fall": -210,
+      "fall_share": 0.008161044613710556,
+      "fall_pct": -0.10785824345146379
+    },
+    {
+      "community_area": 66,
+      "community_name": "Chicago Lawn",
+      "base_n": 3886,
+      "peak_n": 4338,
+      "end_n": 3829,
+      "rise": 452,
+      "rise_share": 0.009864042074940533,
+      "rise_pct": 0.11631497683993824,
+      "fall": -509,
+      "fall_share": 0.01978081765894606,
+      "fall_pct": -0.1173351775011526
+    },
+    {
+      "community_area": 5,
+      "community_name": "North Center",
+      "base_n": 844,
+      "peak_n": 1271,
+      "end_n": 1038,
+      "rise": 427,
+      "rise_share": 0.009318464526547804,
+      "rise_pct": 0.5059241706161137,
+      "fall": -233,
+      "fall_share": 0.009054873309497901,
+      "fall_pct": -0.18332022029897718
+    },
+    {
+      "community_area": 29,
+      "community_name": "North Lawndale",
+      "base_n": 5721,
+      "peak_n": 6120,
+      "end_n": 5030,
+      "rise": 399,
+      "rise_share": 0.008707417672347947,
+      "rise_pct": 0.06974305191400104,
+      "fall": -1090,
+      "fall_share": 0.0423597077568786,
+      "fall_pct": -0.1781045751633987
+    },
+    {
+      "community_area": 76,
+      "community_name": "Ohare",
+      "base_n": 1211,
+      "peak_n": 1607,
+      "end_n": 1209,
+      "rise": 396,
+      "rise_share": 0.00864194836654082,
+      "rise_pct": 0.3270024772914946,
+      "fall": -398,
+      "fall_share": 0.015467122648841909,
+      "fall_pct": -0.2476664592408214
+    },
+    {
+      "community_area": 52,
+      "community_name": "East Side",
+      "base_n": 877,
+      "peak_n": 1249,
+      "end_n": 1088,
+      "rise": 372,
+      "rise_share": 0.0081181939200838,
+      "rise_pct": 0.4241733181299886,
+      "fall": -161,
+      "fall_share": 0.006256800870511426,
+      "fall_pct": -0.1289031224979984
+    },
+    {
+      "community_area": 4,
+      "community_name": "Lincoln Square",
+      "base_n": 1433,
+      "peak_n": 1801,
+      "end_n": 1538,
+      "rise": 368,
+      "rise_share": 0.008030901512340965,
+      "rise_pct": 0.2568039078855548,
+      "fall": -263,
+      "fall_share": 0.010220736825742266,
+      "fall_pct": -0.14602998334258746
+    },
+    {
+      "community_area": 36,
+      "community_name": "Oakland",
+      "base_n": 492,
+      "peak_n": 841,
+      "end_n": 682,
+      "rise": 349,
+      "rise_share": 0.00761626257556249,
+      "rise_pct": 0.709349593495935,
+      "fall": -159,
+      "fall_share": 0.006179076636095134,
+      "fall_pct": -0.18906064209274673
+    },
+    {
+      "community_area": 57,
+      "community_name": "Archer Heights",
+      "base_n": 549,
+      "peak_n": 886,
+      "end_n": 813,
+      "rise": 337,
+      "rise_share": 0.007354385352333981,
+      "rise_pct": 0.6138433515482696,
+      "fall": -73,
+      "fall_share": 0.0028369345561946213,
+      "fall_pct": -0.08239277652370203
+    },
+    {
+      "community_area": 62,
+      "community_name": "West Elsdon",
+      "base_n": 587,
+      "peak_n": 903,
+      "end_n": 769,
+      "rise": 316,
+      "rise_share": 0.006896100211684089,
+      "rise_pct": 0.5383304940374787,
+      "fall": -134,
+      "fall_share": 0.005207523705891497,
+      "fall_pct": -0.14839424141749724
+    },
+    {
+      "community_area": 27,
+      "community_name": "East Garfield Park",
+      "base_n": 3270,
+      "peak_n": 3580,
+      "end_n": 2877,
+      "rise": 310,
+      "rise_share": 0.006765161600069834,
+      "rise_pct": 0.09480122324159021,
+      "fall": -703,
+      "fall_share": 0.027320068397326286,
+      "fall_pct": -0.19636871508379888
+    },
+    {
+      "community_area": 64,
+      "community_name": "Clearing",
+      "base_n": 779,
+      "peak_n": 1074,
+      "end_n": 844,
+      "rise": 295,
+      "rise_share": 0.006437815071034197,
+      "rise_pct": 0.37869062901155326,
+      "fall": -230,
+      "fall_share": 0.008938286957873465,
+      "fall_pct": -0.21415270018621974
+    },
+    {
+      "community_area": 20,
+      "community_name": "Hermosa",
+      "base_n": 1046,
+      "peak_n": 1338,
+      "end_n": 1062,
+      "rise": 292,
+      "rise_share": 0.006372345765227069,
+      "rise_pct": 0.27915869980879543,
+      "fall": -276,
+      "fall_share": 0.010725944349448157,
+      "fall_pct": -0.2062780269058296
+    },
+    {
+      "community_area": 60,
+      "community_name": "Bridgeport",
+      "base_n": 1082,
+      "peak_n": 1369,
+      "end_n": 1343,
+      "rise": 287,
+      "rise_share": 0.006263230255548524,
+      "rise_pct": 0.26524953789279115,
+      "fall": -26,
+      "fall_share": 0.001010415047411783,
+      "fall_pct": -0.018991964937910884
+    },
+    {
+      "community_area": 68,
+      "community_name": "Englewood",
+      "base_n": 4085,
+      "peak_n": 4340,
+      "end_n": 3739,
+      "rise": 255,
+      "rise_share": 0.005564890993605831,
+      "rise_pct": 0.06242350061199511,
+      "fall": -601,
+      "fall_share": 0.023356132442095445,
+      "fall_pct": -0.13847926267281105
+    },
+    {
+      "community_area": 11,
+      "community_name": "Jefferson Park",
+      "base_n": 730,
+      "peak_n": 970,
+      "end_n": 741,
+      "rise": 240,
+      "rise_share": 0.005237544464570194,
+      "rise_pct": 0.3287671232876712,
+      "fall": -229,
+      "fall_share": 0.00889942484066532,
+      "fall_pct": -0.23608247422680412
+    },
+    {
+      "community_area": 59,
+      "community_name": "Mckinley Park",
+      "base_n": 574,
+      "peak_n": 787,
+      "end_n": 859,
+      "rise": 213,
+      "rise_share": 0.0046483207123060475,
+      "rise_pct": 0.3710801393728223,
+      "fall": 72,
+      "fall_share": -0.002798072438986476,
+      "fall_pct": 0.09148665819567979
+    },
+    {
+      "community_area": 34,
+      "community_name": "Armour Square",
+      "base_n": 741,
+      "peak_n": 946,
+      "end_n": 1078,
+      "rise": 205,
+      "rise_share": 0.004473735896820374,
+      "rise_pct": 0.2766531713900135,
+      "fall": 132,
+      "fall_share": -0.005129799471475206,
+      "fall_pct": 0.13953488372093023
+    },
+    {
+      "community_area": 72,
+      "community_name": "Beverly",
+      "base_n": 662,
+      "peak_n": 864,
+      "end_n": 829,
+      "rise": 202,
+      "rise_share": 0.004408266591013246,
+      "rise_pct": 0.30513595166163143,
+      "fall": -35,
+      "fall_share": 0.0013601741022850925,
+      "fall_pct": -0.04050925925925926
+    },
+    {
+      "community_area": 75,
+      "community_name": "Morgan Park",
+      "base_n": 1467,
+      "peak_n": 1666,
+      "end_n": 1468,
+      "rise": 199,
+      "rise_share": 0.004342797285206119,
+      "rise_pct": 0.1356509884117246,
+      "fall": -198,
+      "fall_share": 0.007694699207212809,
+      "fall_pct": -0.11884753901560624
+    },
+    {
+      "community_area": 13,
+      "community_name": "North Park",
+      "base_n": 589,
+      "peak_n": 760,
+      "end_n": 610,
+      "rise": 171,
+      "rise_share": 0.003731750431006263,
+      "rise_pct": 0.2903225806451613,
+      "fall": -150,
+      "fall_share": 0.005829317581221825,
+      "fall_pct": -0.19736842105263158
+    },
+    {
+      "community_area": 17,
+      "community_name": "Dunning",
+      "base_n": 1300,
+      "peak_n": 1465,
+      "end_n": 1194,
+      "rise": 165,
+      "rise_share": 0.0036008118193920084,
+      "rise_pct": 0.12692307692307692,
+      "fall": -271,
+      "fall_share": 0.01053163376340743,
+      "fall_pct": -0.1849829351535836
+    },
+    {
+      "community_area": 18,
+      "community_name": "Montclare",
+      "base_n": 431,
+      "peak_n": 595,
+      "end_n": 457,
+      "rise": 164,
+      "rise_share": 0.003578988717456299,
+      "rise_pct": 0.3805104408352668,
+      "fall": -138,
+      "fall_share": 0.005362972174724079,
+      "fall_pct": -0.2319327731092437
+    },
+    {
+      "community_area": 48,
+      "community_name": "Calumet Heights",
+      "base_n": 1114,
+      "peak_n": 1276,
+      "end_n": 1038,
+      "rise": 162,
+      "rise_share": 0.003535342513584881,
+      "rise_pct": 0.14542190305206462,
+      "fall": -238,
+      "fall_share": 0.009249183895538629,
+      "fall_pct": -0.1865203761755486
+    },
+    {
+      "community_area": 54,
+      "community_name": "Riverdale",
+      "base_n": 953,
+      "peak_n": 1102,
+      "end_n": 966,
+      "rise": 149,
+      "rise_share": 0.0032516421884206622,
+      "rise_pct": 0.15634837355718784,
+      "fall": -136,
+      "fall_share": 0.005285247940307788,
+      "fall_pct": -0.12341197822141561
+    },
+    {
+      "community_area": 37,
+      "community_name": "Fuller Park",
+      "base_n": 460,
+      "peak_n": 600,
+      "end_n": 575,
+      "rise": 140,
+      "rise_share": 0.00305523427099928,
+      "rise_pct": 0.30434782608695654,
+      "fall": -25,
+      "fall_share": 0.0009715529302036375,
+      "fall_pct": -0.041666666666666664
+    },
+    {
+      "community_area": 55,
+      "community_name": "Hegewisch",
+      "base_n": 520,
+      "peak_n": 628,
+      "end_n": 621,
+      "rise": 108,
+      "rise_share": 0.0023568950090565874,
+      "rise_pct": 0.2076923076923077,
+      "fall": -7,
+      "fall_share": 0.0002720348204570185,
+      "fall_pct": -0.011146496815286623
+    },
+    {
+      "community_area": 50,
+      "community_name": "Pullman",
+      "base_n": 802,
+      "peak_n": 900,
+      "end_n": 926,
+      "rise": 98,
+      "rise_share": 0.002138663989699496,
+      "rise_pct": 0.12219451371571072,
+      "fall": 26,
+      "fall_share": -0.001010415047411783,
+      "fall_pct": 0.028888888888888888
+    },
+    {
+      "community_area": 45,
+      "community_name": "Avalon Park",
+      "base_n": 948,
+      "peak_n": 1018,
+      "end_n": 893,
+      "rise": 70,
+      "rise_share": 0.00152761713549964,
+      "rise_pct": 0.07383966244725738,
+      "fall": -125,
+      "fall_share": 0.004857764651018188,
+      "fall_pct": -0.12278978388998035
+    },
+    {
+      "community_area": 53,
+      "community_name": "West Pullman",
+      "base_n": 2964,
+      "peak_n": 3024,
+      "end_n": 2703,
+      "rise": 60,
+      "rise_share": 0.0013093861161425485,
+      "rise_pct": 0.020242914979757085,
+      "fall": -321,
+      "fall_share": 0.012474739623814705,
+      "fall_pct": -0.10615079365079365
+    },
+    {
+      "community_area": 12,
+      "community_name": "Forest Glen",
+      "base_n": 400,
+      "peak_n": 444,
+      "end_n": 317,
+      "rise": 44,
+      "rise_share": 0.0009602164851712022,
+      "rise_pct": 0.11,
+      "fall": -127,
+      "fall_share": 0.004935488885434478,
+      "fall_pct": -0.28603603603603606
+    },
+    {
+      "community_area": 10,
+      "community_name": "Norwood Park",
+      "base_n": 1018,
+      "peak_n": 1056,
+      "end_n": 886,
+      "rise": 38,
+      "rise_share": 0.0008292778735569474,
+      "rise_pct": 0.03732809430255403,
+      "fall": -170,
+      "fall_share": 0.006606559925384735,
+      "fall_pct": -0.16098484848484848
+    },
+    {
+      "community_area": 47,
+      "community_name": "Burnside",
+      "base_n": 270,
+      "peak_n": 307,
+      "end_n": 245,
+      "rise": 37,
+      "rise_share": 0.0008074547716212382,
+      "rise_pct": 0.13703703703703704,
+      "fall": -62,
+      "fall_share": 0.002409451266905021,
+      "fall_pct": -0.20195439739413681
+    },
+    {
+      "community_area": 74,
+      "community_name": "Mount Greenwood",
+      "base_n": 426,
+      "peak_n": 460,
+      "end_n": 399,
+      "rise": 34,
+      "rise_share": 0.0007419854658141108,
+      "rise_pct": 0.07981220657276995,
+      "fall": -61,
+      "fall_share": 0.0023705891496968753,
+      "fall_pct": -0.13260869565217392
+    },
+    {
+      "community_area": 9,
+      "community_name": "Edison Park",
+      "base_n": 201,
+      "peak_n": 228,
+      "end_n": 155,
+      "rise": 27,
+      "rise_share": 0.0005892237522641469,
+      "rise_pct": 0.13432835820895522,
+      "fall": -73,
+      "fall_share": 0.0028369345561946213,
+      "fall_pct": -0.3201754385964912
+    },
+    {
+      "community_area": 67,
+      "community_name": "West Englewood",
+      "base_n": 4330,
+      "peak_n": 4118,
+      "end_n": 3644,
+      "rise": -212,
+      "rise_share": -0.004626497610370338,
+      "rise_pct": -0.04896073903002309,
+      "fall": -474,
+      "fall_share": 0.018420643556660968,
+      "fall_pct": -0.11510441962117533
+    },
+    {
+      "community_area": 26,
+      "community_name": "West Garfield Park",
+      "base_n": 3827,
+      "peak_n": 3370,
+      "end_n": 2960,
+      "rise": -457,
+      "rise_share": -0.009973157584619077,
+      "rise_pct": -0.11941468513195715,
+      "fall": -410,
+      "fall_share": 0.015933468055339656,
+      "fall_pct": -0.12166172106824925
+    }
+  ],
+  "category_arrest_year": [
+    {
+      "primary_type": "ARSON",
+      "year": 2020,
+      "incidents": 499,
+      "arrests": 35,
+      "arrest_rate": 0.07014028056112225
+    },
+    {
+      "primary_type": "ARSON",
+      "year": 2021,
+      "incidents": 440,
+      "arrests": 42,
+      "arrest_rate": 0.09545454545454546
+    },
+    {
+      "primary_type": "ARSON",
+      "year": 2022,
+      "incidents": 358,
+      "arrests": 34,
+      "arrest_rate": 0.09497206703910614
+    },
+    {
+      "primary_type": "ARSON",
+      "year": 2023,
+      "incidents": 427,
+      "arrests": 48,
+      "arrest_rate": 0.11241217798594848
+    },
+    {
+      "primary_type": "ARSON",
+      "year": 2024,
+      "incidents": 419,
+      "arrests": 36,
+      "arrest_rate": 0.08591885441527446
+    },
+    {
+      "primary_type": "ARSON",
+      "year": 2025,
+      "incidents": 311,
+      "arrests": 39,
+      "arrest_rate": 0.12540192926045016
+    },
+    {
+      "primary_type": "ARSON",
+      "year": 2026,
+      "incidents": 317,
+      "arrests": 24,
+      "arrest_rate": 0.07570977917981073
+    },
+    {
+      "primary_type": "ASSAULT",
+      "year": 2020,
+      "incidents": 15652,
+      "arrests": 2011,
+      "arrest_rate": 0.12848198313314593
+    },
+    {
+      "primary_type": "ASSAULT",
+      "year": 2021,
+      "incidents": 17123,
+      "arrests": 1537,
+      "arrest_rate": 0.08976230800677451
+    },
+    {
+      "primary_type": "ASSAULT",
+      "year": 2022,
+      "incidents": 17583,
+      "arrests": 1716,
+      "arrest_rate": 0.09759426718989933
+    },
+    {
+      "primary_type": "ASSAULT",
+      "year": 2023,
+      "incidents": 19054,
+      "arrests": 1951,
+      "arrest_rate": 0.10239319827857668
+    },
+    {
+      "primary_type": "ASSAULT",
+      "year": 2024,
+      "incidents": 20140,
+      "arrests": 2158,
+      "arrest_rate": 0.10714995034756702
+    },
+    {
+      "primary_type": "ASSAULT",
+      "year": 2025,
+      "incidents": 18489,
+      "arrests": 2272,
+      "arrest_rate": 0.12288387689977824
+    },
+    {
+      "primary_type": "ASSAULT",
+      "year": 2026,
+      "incidents": 17757,
+      "arrests": 2403,
+      "arrest_rate": 0.1353269133299544
+    },
+    {
+      "primary_type": "BATTERY",
+      "year": 2020,
+      "incidents": 35812,
+      "arrests": 5999,
+      "arrest_rate": 0.16751368256450352
+    },
+    {
+      "primary_type": "BATTERY",
+      "year": 2021,
+      "incidents": 34237,
+      "arrests": 4861,
+      "arrest_rate": 0.1419808978590414
+    },
+    {
+      "primary_type": "BATTERY",
+      "year": 2022,
+      "incidents": 34892,
+      "arrests": 5028,
+      "arrest_rate": 0.14410179983950475
+    },
+    {
+      "primary_type": "BATTERY",
+      "year": 2023,
+      "incidents": 37284,
+      "arrests": 5856,
+      "arrest_rate": 0.1570646926295462
+    },
+    {
+      "primary_type": "BATTERY",
+      "year": 2024,
+      "incidents": 39172,
+      "arrests": 6632,
+      "arrest_rate": 0.169304605330338
+    },
+    {
+      "primary_type": "BATTERY",
+      "year": 2025,
+      "incidents": 36203,
+      "arrests": 6883,
+      "arrest_rate": 0.19012236554981632
+    },
+    {
+      "primary_type": "BATTERY",
+      "year": 2026,
+      "incidents": 36031,
+      "arrests": 6903,
+      "arrest_rate": 0.191585024007105
+    },
+    {
+      "primary_type": "BURGLARY",
+      "year": 2020,
+      "incidents": 7591,
+      "arrests": 444,
+      "arrest_rate": 0.05849031748122777
+    },
+    {
+      "primary_type": "BURGLARY",
+      "year": 2021,
+      "incidents": 5209,
+      "arrests": 243,
+      "arrest_rate": 0.04665002879631407
+    },
+    {
+      "primary_type": "BURGLARY",
+      "year": 2022,
+      "incidents": 6224,
+      "arrests": 319,
+      "arrest_rate": 0.051253213367609254
+    },
+    {
+      "primary_type": "BURGLARY",
+      "year": 2023,
+      "incidents": 6191,
+      "arrests": 382,
+      "arrest_rate": 0.06170247132934906
+    },
+    {
+      "primary_type": "BURGLARY",
+      "year": 2024,
+      "incidents": 6894,
+      "arrests": 393,
+      "arrest_rate": 0.05700609225413403
+    },
+    {
+      "primary_type": "BURGLARY",
+      "year": 2025,
+      "incidents": 8056,
+      "arrests": 445,
+      "arrest_rate": 0.055238331678252234
+    },
+    {
+      "primary_type": "BURGLARY",
+      "year": 2026,
+      "incidents": 11761,
+      "arrests": 355,
+      "arrest_rate": 0.030184508120057817
+    },
+    {
+      "primary_type": "CONCEALED CARRY LICENSE VIOLATION",
+      "year": 2020,
+      "incidents": 127,
+      "arrests": 123,
+      "arrest_rate": 0.968503937007874
+    },
+    {
+      "primary_type": "CONCEALED CARRY LICENSE VIOLATION",
+      "year": 2021,
+      "incidents": 158,
+      "arrests": 153,
+      "arrest_rate": 0.9683544303797469
+    },
+    {
+      "primary_type": "CONCEALED CARRY LICENSE VIOLATION",
+      "year": 2022,
+      "incidents": 147,
+      "arrests": 142,
+      "arrest_rate": 0.9659863945578231
+    },
+    {
+      "primary_type": "CONCEALED CARRY LICENSE VIOLATION",
+      "year": 2023,
+      "incidents": 169,
+      "arrests": 160,
+      "arrest_rate": 0.9467455621301775
+    },
+    {
+      "primary_type": "CONCEALED CARRY LICENSE VIOLATION",
+      "year": 2024,
+      "incidents": 170,
+      "arrests": 166,
+      "arrest_rate": 0.9764705882352941
+    },
+    {
+      "primary_type": "CONCEALED CARRY LICENSE VIOLATION",
+      "year": 2025,
+      "incidents": 239,
+      "arrests": 232,
+      "arrest_rate": 0.9707112970711297
+    },
+    {
+      "primary_type": "CONCEALED CARRY LICENSE VIOLATION",
+      "year": 2026,
+      "incidents": 222,
+      "arrests": 203,
+      "arrest_rate": 0.9144144144144144
+    },
+    {
+      "primary_type": "CRIM SEXUAL ASSAULT",
+      "year": 2020,
+      "incidents": 77,
+      "arrests": 3,
+      "arrest_rate": 0.03896103896103896
+    },
+    {
+      "primary_type": "CRIMINAL DAMAGE",
+      "year": 2020,
+      "incidents": 21326,
+      "arrests": 1033,
+      "arrest_rate": 0.048438525743224235
+    },
+    {
+      "primary_type": "CRIMINAL DAMAGE",
+      "year": 2021,
+      "incidents": 20990,
+      "arrests": 776,
+      "arrest_rate": 0.03696998570747975
+    },
+    {
+      "primary_type": "CRIMINAL DAMAGE",
+      "year": 2022,
+      "incidents": 22524,
+      "arrests": 763,
+      "arrest_rate": 0.03387497780145622
+    },
+    {
+      "primary_type": "CRIMINAL DAMAGE",
+      "year": 2023,
+      "incidents": 25221,
+      "arrests": 808,
+      "arrest_rate": 0.03203679473454661
+    },
+    {
+      "primary_type": "CRIMINAL DAMAGE",
+      "year": 2024,
+      "incidents": 24202,
+      "arrests": 933,
+      "arrest_rate": 0.038550533013800514
+    },
+    {
+      "primary_type": "CRIMINAL DAMAGE",
+      "year": 2025,
+      "incidents": 22059,
+      "arrests": 966,
+      "arrest_rate": 0.043791649666802664
+    },
+    {
+      "primary_type": "CRIMINAL DAMAGE",
+      "year": 2026,
+      "incidents": 21424,
+      "arrests": 989,
+      "arrest_rate": 0.04616318147871546
+    },
+    {
+      "primary_type": "CRIMINAL SEXUAL ASSAULT",
+      "year": 2020,
+      "incidents": 1090,
+      "arrests": 74,
+      "arrest_rate": 0.06788990825688074
+    },
+    {
+      "primary_type": "CRIMINAL SEXUAL ASSAULT",
+      "year": 2021,
+      "incidents": 1371,
+      "arrests": 82,
+      "arrest_rate": 0.05981035740335521
+    },
+    {
+      "primary_type": "CRIMINAL SEXUAL ASSAULT",
+      "year": 2022,
+      "incidents": 1487,
+      "arrests": 92,
+      "arrest_rate": 0.06186953597848016
+    },
+    {
+      "primary_type": "CRIMINAL SEXUAL ASSAULT",
+      "year": 2023,
+      "incidents": 1545,
+      "arrests": 88,
+      "arrest_rate": 0.056957928802589
+    },
+    {
+      "primary_type": "CRIMINAL SEXUAL ASSAULT",
+      "year": 2024,
+      "incidents": 1480,
+      "arrests": 79,
+      "arrest_rate": 0.05337837837837838
+    },
+    {
+      "primary_type": "CRIMINAL SEXUAL ASSAULT",
+      "year": 2025,
+      "incidents": 1537,
+      "arrests": 66,
+      "arrest_rate": 0.04294079375406636
+    },
+    {
+      "primary_type": "CRIMINAL SEXUAL ASSAULT",
+      "year": 2026,
+      "incidents": 1548,
+      "arrests": 39,
+      "arrest_rate": 0.025193798449612403
+    },
+    {
+      "primary_type": "CRIMINAL TRESPASS",
+      "year": 2020,
+      "incidents": 3640,
+      "arrests": 1526,
+      "arrest_rate": 0.41923076923076924
+    },
+    {
+      "primary_type": "CRIMINAL TRESPASS",
+      "year": 2021,
+      "incidents": 2825,
+      "arrests": 839,
+      "arrest_rate": 0.29699115044247787
+    },
+    {
+      "primary_type": "CRIMINAL TRESPASS",
+      "year": 2022,
+      "incidents": 3553,
+      "arrests": 1046,
+      "arrest_rate": 0.29439909935265973
+    },
+    {
+      "primary_type": "CRIMINAL TRESPASS",
+      "year": 2023,
+      "incidents": 3924,
+      "arrests": 1095,
+      "arrest_rate": 0.2790519877675841
+    },
+    {
+      "primary_type": "CRIMINAL TRESPASS",
+      "year": 2024,
+      "incidents": 4121,
+      "arrests": 1168,
+      "arrest_rate": 0.28342635282698375
+    },
+    {
+      "primary_type": "CRIMINAL TRESPASS",
+      "year": 2025,
+      "incidents": 4449,
+      "arrests": 1394,
+      "arrest_rate": 0.3133288379411104
+    },
+    {
+      "primary_type": "CRIMINAL TRESPASS",
+      "year": 2026,
+      "incidents": 4675,
+      "arrests": 1536,
+      "arrest_rate": 0.3285561497326203
+    },
+    {
+      "primary_type": "DECEPTIVE PRACTICE",
+      "year": 2020,
+      "incidents": 13746,
+      "arrests": 339,
+      "arrest_rate": 0.02466171977302488
+    },
+    {
+      "primary_type": "DECEPTIVE PRACTICE",
+      "year": 2021,
+      "incidents": 15621,
+      "arrests": 190,
+      "arrest_rate": 0.012163113757121823
+    },
+    {
+      "primary_type": "DECEPTIVE PRACTICE",
+      "year": 2022,
+      "incidents": 14267,
+      "arrests": 257,
+      "arrest_rate": 0.018013597813135208
+    },
+    {
+      "primary_type": "DECEPTIVE PRACTICE",
+      "year": 2023,
+      "incidents": 14990,
+      "arrests": 672,
+      "arrest_rate": 0.04482988659106071
+    },
+    {
+      "primary_type": "DECEPTIVE PRACTICE",
+      "year": 2024,
+      "incidents": 13990,
+      "arrests": 464,
+      "arrest_rate": 0.033166547533952824
+    },
+    {
+      "primary_type": "DECEPTIVE PRACTICE",
+      "year": 2025,
+      "incidents": 13134,
+      "arrests": 400,
+      "arrest_rate": 0.030455306837216384
+    },
+    {
+      "primary_type": "DECEPTIVE PRACTICE",
+      "year": 2026,
+      "incidents": 11169,
+      "arrests": 254,
+      "arrest_rate": 0.0227415166980034
+    },
+    {
+      "primary_type": "GAMBLING",
+      "year": 2020,
+      "incidents": 22,
+      "arrests": 22,
+      "arrest_rate": 1.0
+    },
+    {
+      "primary_type": "GAMBLING",
+      "year": 2021,
+      "incidents": 12,
+      "arrests": 11,
+      "arrest_rate": 0.9166666666666666
+    },
+    {
+      "primary_type": "GAMBLING",
+      "year": 2022,
+      "incidents": 9,
+      "arrests": 8,
+      "arrest_rate": 0.8888888888888888
+    },
+    {
+      "primary_type": "GAMBLING",
+      "year": 2023,
+      "incidents": 14,
+      "arrests": 14,
+      "arrest_rate": 1.0
+    },
+    {
+      "primary_type": "GAMBLING",
+      "year": 2024,
+      "incidents": 18,
+      "arrests": 18,
+      "arrest_rate": 1.0
+    },
+    {
+      "primary_type": "GAMBLING",
+      "year": 2025,
+      "incidents": 11,
+      "arrests": 11,
+      "arrest_rate": 1.0
+    },
+    {
+      "primary_type": "GAMBLING",
+      "year": 2026,
+      "incidents": 16,
+      "arrests": 16,
+      "arrest_rate": 1.0
+    },
+    {
+      "primary_type": "HOMICIDE",
+      "year": 2020,
+      "incidents": 676,
+      "arrests": 317,
+      "arrest_rate": 0.46893491124260356
+    },
+    {
+      "primary_type": "HOMICIDE",
+      "year": 2021,
+      "incidents": 697,
+      "arrests": 254,
+      "arrest_rate": 0.36441893830703015
+    },
+    {
+      "primary_type": "HOMICIDE",
+      "year": 2022,
+      "incidents": 616,
+      "arrests": 271,
+      "arrest_rate": 0.43993506493506496
+    },
+    {
+      "primary_type": "HOMICIDE",
+      "year": 2023,
+      "incidents": 543,
+      "arrests": 233,
+      "arrest_rate": 0.429097605893186
+    },
+    {
+      "primary_type": "HOMICIDE",
+      "year": 2024,
+      "incidents": 517,
+      "arrests": 212,
+      "arrest_rate": 0.41005802707930367
+    },
+    {
+      "primary_type": "HOMICIDE",
+      "year": 2025,
+      "incidents": 378,
+      "arrests": 169,
+      "arrest_rate": 0.4470899470899471
+    },
+    {
+      "primary_type": "HOMICIDE",
+      "year": 2026,
+      "incidents": 362,
+      "arrests": 79,
+      "arrest_rate": 0.21823204419889503
+    },
+    {
+      "primary_type": "HUMAN TRAFFICKING",
+      "year": 2020,
+      "incidents": 7,
+      "arrests": 1,
+      "arrest_rate": 0.14285714285714285
+    },
+    {
+      "primary_type": "HUMAN TRAFFICKING",
+      "year": 2021,
+      "incidents": 11,
+      "arrests": 2,
+      "arrest_rate": 0.18181818181818182
+    },
+    {
+      "primary_type": "HUMAN TRAFFICKING",
+      "year": 2022,
+      "incidents": 16,
+      "arrests": 0,
+      "arrest_rate": 0.0
+    },
+    {
+      "primary_type": "HUMAN TRAFFICKING",
+      "year": 2023,
+      "incidents": 13,
+      "arrests": 0,
+      "arrest_rate": 0.0
+    },
+    {
+      "primary_type": "HUMAN TRAFFICKING",
+      "year": 2024,
+      "incidents": 15,
+      "arrests": 0,
+      "arrest_rate": 0.0
+    },
+    {
+      "primary_type": "HUMAN TRAFFICKING",
+      "year": 2025,
+      "incidents": 16,
+      "arrests": 1,
+      "arrest_rate": 0.0625
+    },
+    {
+      "primary_type": "HUMAN TRAFFICKING",
+      "year": 2026,
+      "incidents": 23,
+      "arrests": 0,
+      "arrest_rate": 0.0
+    },
+    {
+      "primary_type": "INTERFERENCE WITH PUBLIC OFFICER",
+      "year": 2020,
+      "incidents": 580,
+      "arrests": 536,
+      "arrest_rate": 0.9241379310344827
+    },
+    {
+      "primary_type": "INTERFERENCE WITH PUBLIC OFFICER",
+      "year": 2021,
+      "incidents": 263,
+      "arrests": 223,
+      "arrest_rate": 0.8479087452471483
+    },
+    {
+      "primary_type": "INTERFERENCE WITH PUBLIC OFFICER",
+      "year": 2022,
+      "incidents": 346,
+      "arrests": 309,
+      "arrest_rate": 0.8930635838150289
+    },
+    {
+      "primary_type": "INTERFERENCE WITH PUBLIC OFFICER",
+      "year": 2023,
+      "incidents": 486,
+      "arrests": 422,
+      "arrest_rate": 0.8683127572016461
+    },
+    {
+      "primary_type": "INTERFERENCE WITH PUBLIC OFFICER",
+      "year": 2024,
+      "incidents": 578,
+      "arrests": 511,
+      "arrest_rate": 0.884083044982699
+    },
+    {
+      "primary_type": "INTERFERENCE WITH PUBLIC OFFICER",
+      "year": 2025,
+      "incidents": 784,
+      "arrests": 719,
+      "arrest_rate": 0.9170918367346939
+    },
+    {
+      "primary_type": "INTERFERENCE WITH PUBLIC OFFICER",
+      "year": 2026,
+      "incidents": 874,
+      "arrests": 773,
+      "arrest_rate": 0.8844393592677345
+    },
+    {
+      "primary_type": "INTIMIDATION",
+      "year": 2020,
+      "incidents": 142,
+      "arrests": 6,
+      "arrest_rate": 0.04225352112676056
+    },
+    {
+      "primary_type": "INTIMIDATION",
+      "year": 2021,
+      "incidents": 105,
+      "arrests": 4,
+      "arrest_rate": 0.0380952380952381
+    },
+    {
+      "primary_type": "INTIMIDATION",
+      "year": 2022,
+      "incidents": 145,
+      "arrests": 2,
+      "arrest_rate": 0.013793103448275862
+    },
+    {
+      "primary_type": "INTIMIDATION",
+      "year": 2023,
+      "incidents": 215,
+      "arrests": 1,
+      "arrest_rate": 0.004651162790697674
+    },
+    {
+      "primary_type": "INTIMIDATION",
+      "year": 2024,
+      "incidents": 138,
+      "arrests": 4,
+      "arrest_rate": 0.028985507246376812
+    },
+    {
+      "primary_type": "INTIMIDATION",
+      "year": 2025,
+      "incidents": 113,
+      "arrests": 4,
+      "arrest_rate": 0.035398230088495575
+    },
+    {
+      "primary_type": "INTIMIDATION",
+      "year": 2026,
+      "incidents": 212,
+      "arrests": 1,
+      "arrest_rate": 0.0047169811320754715
+    },
+    {
+      "primary_type": "KIDNAPPING",
+      "year": 2020,
+      "incidents": 107,
+      "arrests": 10,
+      "arrest_rate": 0.09345794392523364
+    },
+    {
+      "primary_type": "KIDNAPPING",
+      "year": 2021,
+      "incidents": 72,
+      "arrests": 4,
+      "arrest_rate": 0.05555555555555555
+    },
+    {
+      "primary_type": "KIDNAPPING",
+      "year": 2022,
+      "incidents": 98,
+      "arrests": 11,
+      "arrest_rate": 0.11224489795918367
+    },
+    {
+      "primary_type": "KIDNAPPING",
+      "year": 2023,
+      "incidents": 118,
+      "arrests": 4,
+      "arrest_rate": 0.03389830508474576
+    },
+    {
+      "primary_type": "KIDNAPPING",
+      "year": 2024,
+      "incidents": 77,
+      "arrests": 6,
+      "arrest_rate": 0.07792207792207792
+    },
+    {
+      "primary_type": "KIDNAPPING",
+      "year": 2025,
+      "incidents": 72,
+      "arrests": 6,
+      "arrest_rate": 0.08333333333333333
+    },
+    {
+      "primary_type": "KIDNAPPING",
+      "year": 2026,
+      "incidents": 94,
+      "arrests": 10,
+      "arrest_rate": 0.10638297872340426
+    },
+    {
+      "primary_type": "LIQUOR LAW VIOLATION",
+      "year": 2020,
+      "incidents": 136,
+      "arrests": 136,
+      "arrest_rate": 1.0
+    },
+    {
+      "primary_type": "LIQUOR LAW VIOLATION",
+      "year": 2021,
+      "incidents": 139,
+      "arrests": 139,
+      "arrest_rate": 1.0
+    },
+    {
+      "primary_type": "LIQUOR LAW VIOLATION",
+      "year": 2022,
+      "incidents": 171,
+      "arrests": 168,
+      "arrest_rate": 0.9824561403508771
+    },
+    {
+      "primary_type": "LIQUOR LAW VIOLATION",
+      "year": 2023,
+      "incidents": 155,
+      "arrests": 153,
+      "arrest_rate": 0.9870967741935484
+    },
+    {
+      "primary_type": "LIQUOR LAW VIOLATION",
+      "year": 2024,
+      "incidents": 167,
+      "arrests": 157,
+      "arrest_rate": 0.9401197604790419
+    },
+    {
+      "primary_type": "LIQUOR LAW VIOLATION",
+      "year": 2025,
+      "incidents": 174,
+      "arrests": 161,
+      "arrest_rate": 0.9252873563218391
+    },
+    {
+      "primary_type": "LIQUOR LAW VIOLATION",
+      "year": 2026,
+      "incidents": 187,
+      "arrests": 182,
+      "arrest_rate": 0.9732620320855615
+    },
+    {
+      "primary_type": "MOTOR VEHICLE THEFT",
+      "year": 2020,
+      "incidents": 8111,
+      "arrests": 410,
+      "arrest_rate": 0.05054863765257058
+    },
+    {
+      "primary_type": "MOTOR VEHICLE THEFT",
+      "year": 2021,
+      "incidents": 8441,
+      "arrests": 295,
+      "arrest_rate": 0.03494846582158512
+    },
+    {
+      "primary_type": "MOTOR VEHICLE THEFT",
+      "year": 2022,
+      "incidents": 15801,
+      "arrests": 460,
+      "arrest_rate": 0.02911208151382824
+    },
+    {
+      "primary_type": "MOTOR VEHICLE THEFT",
+      "year": 2023,
+      "incidents": 24771,
+      "arrests": 654,
+      "arrest_rate": 0.026401840862298655
+    },
+    {
+      "primary_type": "MOTOR VEHICLE THEFT",
+      "year": 2024,
+      "incidents": 18664,
+      "arrests": 536,
+      "arrest_rate": 0.0287183883411916
+    },
+    {
+      "primary_type": "MOTOR VEHICLE THEFT",
+      "year": 2025,
+      "incidents": 14384,
+      "arrests": 489,
+      "arrest_rate": 0.03399610678531702
+    },
+    {
+      "primary_type": "MOTOR VEHICLE THEFT",
+      "year": 2026,
+      "incidents": 15165,
+      "arrests": 569,
+      "arrest_rate": 0.037520606660072536
+    },
+    {
+      "primary_type": "NARCOTICS",
+      "year": 2020,
+      "incidents": 6467,
+      "arrests": 6464,
+      "arrest_rate": 0.9995361063862688
+    },
+    {
+      "primary_type": "NARCOTICS",
+      "year": 2021,
+      "incidents": 4858,
+      "arrests": 4816,
+      "arrest_rate": 0.9913544668587896
+    },
+    {
+      "primary_type": "NARCOTICS",
+      "year": 2022,
+      "incidents": 4066,
+      "arrests": 3976,
+      "arrest_rate": 0.9778652238071815
+    },
+    {
+      "primary_type": "NARCOTICS",
+      "year": 2023,
+      "incidents": 4517,
+      "arrests": 4412,
+      "arrest_rate": 0.9767544830639805
+    },
+    {
+      "primary_type": "NARCOTICS",
+      "year": 2024,
+      "incidents": 4892,
+      "arrests": 4714,
+      "arrest_rate": 0.9636140637775961
+    },
+    {
+      "primary_type": "NARCOTICS",
+      "year": 2025,
+      "incidents": 6444,
+      "arrests": 6237,
+      "arrest_rate": 0.9678770949720671
+    },
+    {
+      "primary_type": "NARCOTICS",
+      "year": 2026,
+      "incidents": 5496,
+      "arrests": 5272,
+      "arrest_rate": 0.9592430858806404
+    },
+    {
+      "primary_type": "NON-CRIMINAL",
+      "year": 2020,
+      "incidents": 1,
+      "arrests": 0,
+      "arrest_rate": 0.0
+    },
+    {
+      "primary_type": "NON-CRIMINAL",
+      "year": 2021,
+      "incidents": 3,
+      "arrests": 0,
+      "arrest_rate": 0.0
+    },
+    {
+      "primary_type": "NON-CRIMINAL",
+      "year": 2022,
+      "incidents": 4,
+      "arrests": 2,
+      "arrest_rate": 0.5
+    },
+    {
+      "primary_type": "NON-CRIMINAL",
+      "year": 2023,
+      "incidents": 2,
+      "arrests": 0,
+      "arrest_rate": 0.0
+    },
+    {
+      "primary_type": "NON-CRIMINAL",
+      "year": 2024,
+      "incidents": 3,
+      "arrests": 1,
+      "arrest_rate": 0.3333333333333333
+    },
+    {
+      "primary_type": "NON-CRIMINAL",
+      "year": 2025,
+      "incidents": 3,
+      "arrests": 3,
+      "arrest_rate": 1.0
+    },
+    {
+      "primary_type": "OBSCENITY",
+      "year": 2020,
+      "incidents": 53,
+      "arrests": 44,
+      "arrest_rate": 0.8301886792452831
+    },
+    {
+      "primary_type": "OBSCENITY",
+      "year": 2021,
+      "incidents": 47,
+      "arrests": 31,
+      "arrest_rate": 0.6595744680851063
+    },
+    {
+      "primary_type": "OBSCENITY",
+      "year": 2022,
+      "incidents": 44,
+      "arrests": 27,
+      "arrest_rate": 0.6136363636363636
+    },
+    {
+      "primary_type": "OBSCENITY",
+      "year": 2023,
+      "incidents": 36,
+      "arrests": 20,
+      "arrest_rate": 0.5555555555555556
+    },
+    {
+      "primary_type": "OBSCENITY",
+      "year": 2024,
+      "incidents": 53,
+      "arrests": 24,
+      "arrest_rate": 0.4528301886792453
+    },
+    {
+      "primary_type": "OBSCENITY",
+      "year": 2025,
+      "incidents": 48,
+      "arrests": 22,
+      "arrest_rate": 0.4583333333333333
+    },
+    {
+      "primary_type": "OBSCENITY",
+      "year": 2026,
+      "incidents": 46,
+      "arrests": 17,
+      "arrest_rate": 0.3695652173913043
+    },
+    {
+      "primary_type": "OFFENSE INVOLVING CHILDREN",
+      "year": 2020,
+      "incidents": 1793,
+      "arrests": 222,
+      "arrest_rate": 0.1238148354712772
+    },
+    {
+      "primary_type": "OFFENSE INVOLVING CHILDREN",
+      "year": 2021,
+      "incidents": 1703,
+      "arrests": 182,
+      "arrest_rate": 0.10687022900763359
+    },
+    {
+      "primary_type": "OFFENSE INVOLVING CHILDREN",
+      "year": 2022,
+      "incidents": 1761,
+      "arrests": 170,
+      "arrest_rate": 0.09653605905735378
+    },
+    {
+      "primary_type": "OFFENSE INVOLVING CHILDREN",
+      "year": 2023,
+      "incidents": 1564,
+      "arrests": 159,
+      "arrest_rate": 0.10166240409207161
+    },
+    {
+      "primary_type": "OFFENSE INVOLVING CHILDREN",
+      "year": 2024,
+      "incidents": 1509,
+      "arrests": 141,
+      "arrest_rate": 0.09343936381709742
+    },
+    {
+      "primary_type": "OFFENSE INVOLVING CHILDREN",
+      "year": 2025,
+      "incidents": 1406,
+      "arrests": 108,
+      "arrest_rate": 0.07681365576102418
+    },
+    {
+      "primary_type": "OFFENSE INVOLVING CHILDREN",
+      "year": 2026,
+      "incidents": 1355,
+      "arrests": 95,
+      "arrest_rate": 0.07011070110701106
+    },
+    {
+      "primary_type": "OTHER NARCOTIC VIOLATION",
+      "year": 2020,
+      "incidents": 6,
+      "arrests": 4,
+      "arrest_rate": 0.6666666666666666
+    },
+    {
+      "primary_type": "OTHER NARCOTIC VIOLATION",
+      "year": 2021,
+      "incidents": 2,
+      "arrests": 1,
+      "arrest_rate": 0.5
+    },
+    {
+      "primary_type": "OTHER NARCOTIC VIOLATION",
+      "year": 2022,
+      "incidents": 5,
+      "arrests": 2,
+      "arrest_rate": 0.4
+    },
+    {
+      "primary_type": "OTHER NARCOTIC VIOLATION",
+      "year": 2023,
+      "incidents": 2,
+      "arrests": 0,
+      "arrest_rate": 0.0
+    },
+    {
+      "primary_type": "OTHER NARCOTIC VIOLATION",
+      "year": 2024,
+      "incidents": 5,
+      "arrests": 3,
+      "arrest_rate": 0.6
+    },
+    {
+      "primary_type": "OTHER NARCOTIC VIOLATION",
+      "year": 2025,
+      "incidents": 9,
+      "arrests": 5,
+      "arrest_rate": 0.5555555555555556
+    },
+    {
+      "primary_type": "OTHER NARCOTIC VIOLATION",
+      "year": 2026,
+      "incidents": 6,
+      "arrests": 3,
+      "arrest_rate": 0.5
+    },
+    {
+      "primary_type": "OTHER OFFENSE",
+      "year": 2020,
+      "incidents": 10742,
+      "arrests": 1534,
+      "arrest_rate": 0.1428039471234407
+    },
+    {
+      "primary_type": "OTHER OFFENSE",
+      "year": 2021,
+      "incidents": 11873,
+      "arrests": 1294,
+      "arrest_rate": 0.10898677672028974
+    },
+    {
+      "primary_type": "OTHER OFFENSE",
+      "year": 2022,
+      "incidents": 12478,
+      "arrests": 1809,
+      "arrest_rate": 0.14497515627504406
+    },
+    {
+      "primary_type": "OTHER OFFENSE",
+      "year": 2023,
+      "incidents": 13092,
+      "arrests": 2050,
+      "arrest_rate": 0.1565841735410938
+    },
+    {
+      "primary_type": "OTHER OFFENSE",
+      "year": 2024,
+      "incidents": 14549,
+      "arrests": 2759,
+      "arrest_rate": 0.18963502646229982
+    },
+    {
+      "primary_type": "OTHER OFFENSE",
+      "year": 2025,
+      "incidents": 14409,
+      "arrests": 3012,
+      "arrest_rate": 0.20903601915469497
+    },
+    {
+      "primary_type": "OTHER OFFENSE",
+      "year": 2026,
+      "incidents": 13086,
+      "arrests": 2217,
+      "arrest_rate": 0.16941769830353048
+    },
+    {
+      "primary_type": "PROSTITUTION",
+      "year": 2020,
+      "incidents": 270,
+      "arrests": 268,
+      "arrest_rate": 0.9925925925925926
+    },
+    {
+      "primary_type": "PROSTITUTION",
+      "year": 2021,
+      "incidents": 72,
+      "arrests": 71,
+      "arrest_rate": 0.9861111111111112
+    },
+    {
+      "primary_type": "PROSTITUTION",
+      "year": 2022,
+      "incidents": 263,
+      "arrests": 260,
+      "arrest_rate": 0.9885931558935361
+    },
+    {
+      "primary_type": "PROSTITUTION",
+      "year": 2023,
+      "incidents": 196,
+      "arrests": 186,
+      "arrest_rate": 0.9489795918367347
+    },
+    {
+      "primary_type": "PROSTITUTION",
+      "year": 2024,
+      "incidents": 249,
+      "arrests": 238,
+      "arrest_rate": 0.9558232931726908
+    },
+    {
+      "primary_type": "PROSTITUTION",
+      "year": 2025,
+      "incidents": 173,
+      "arrests": 158,
+      "arrest_rate": 0.9132947976878613
+    },
+    {
+      "primary_type": "PROSTITUTION",
+      "year": 2026,
+      "incidents": 120,
+      "arrests": 117,
+      "arrest_rate": 0.975
+    },
+    {
+      "primary_type": "PUBLIC INDECENCY",
+      "year": 2020,
+      "incidents": 8,
+      "arrests": 8,
+      "arrest_rate": 1.0
+    },
+    {
+      "primary_type": "PUBLIC INDECENCY",
+      "year": 2021,
+      "incidents": 3,
+      "arrests": 3,
+      "arrest_rate": 1.0
+    },
+    {
+      "primary_type": "PUBLIC INDECENCY",
+      "year": 2022,
+      "incidents": 5,
+      "arrests": 4,
+      "arrest_rate": 0.8
+    },
+    {
+      "primary_type": "PUBLIC INDECENCY",
+      "year": 2023,
+      "incidents": 3,
+      "arrests": 3,
+      "arrest_rate": 1.0
+    },
+    {
+      "primary_type": "PUBLIC INDECENCY",
+      "year": 2024,
+      "incidents": 8,
+      "arrests": 7,
+      "arrest_rate": 0.875
+    },
+    {
+      "primary_type": "PUBLIC INDECENCY",
+      "year": 2025,
+      "incidents": 8,
+      "arrests": 8,
+      "arrest_rate": 1.0
+    },
+    {
+      "primary_type": "PUBLIC INDECENCY",
+      "year": 2026,
+      "incidents": 18,
+      "arrests": 16,
+      "arrest_rate": 0.8888888888888888
+    },
+    {
+      "primary_type": "PUBLIC PEACE VIOLATION",
+      "year": 2020,
+      "incidents": 1180,
+      "arrests": 412,
+      "arrest_rate": 0.34915254237288135
+    },
+    {
+      "primary_type": "PUBLIC PEACE VIOLATION",
+      "year": 2021,
+      "incidents": 514,
+      "arrests": 199,
+      "arrest_rate": 0.38715953307393
+    },
+    {
+      "primary_type": "PUBLIC PEACE VIOLATION",
+      "year": 2022,
+      "incidents": 619,
+      "arrests": 274,
+      "arrest_rate": 0.44264943457189015
+    },
+    {
+      "primary_type": "PUBLIC PEACE VIOLATION",
+      "year": 2023,
+      "incidents": 742,
+      "arrests": 331,
+      "arrest_rate": 0.44609164420485176
+    },
+    {
+      "primary_type": "PUBLIC PEACE VIOLATION",
+      "year": 2024,
+      "incidents": 868,
+      "arrests": 431,
+      "arrest_rate": 0.4965437788018433
+    },
+    {
+      "primary_type": "PUBLIC PEACE VIOLATION",
+      "year": 2025,
+      "incidents": 918,
+      "arrests": 477,
+      "arrest_rate": 0.5196078431372549
+    },
+    {
+      "primary_type": "PUBLIC PEACE VIOLATION",
+      "year": 2026,
+      "incidents": 1112,
+      "arrests": 647,
+      "arrest_rate": 0.5818345323741008
+    },
+    {
+      "primary_type": "ROBBERY",
+      "year": 2020,
+      "incidents": 6540,
+      "arrests": 499,
+      "arrest_rate": 0.07629969418960245
+    },
+    {
+      "primary_type": "ROBBERY",
+      "year": 2021,
+      "incidents": 6241,
+      "arrests": 409,
+      "arrest_rate": 0.06553436949206858
+    },
+    {
+      "primary_type": "ROBBERY",
+      "year": 2022,
+      "incidents": 7224,
+      "arrests": 454,
+      "arrest_rate": 0.06284606866002215
+    },
+    {
+      "primary_type": "ROBBERY",
+      "year": 2023,
+      "incidents": 9046,
+      "arrests": 553,
+      "arrest_rate": 0.06113199204068096
+    },
+    {
+      "primary_type": "ROBBERY",
+      "year": 2024,
+      "incidents": 7673,
+      "arrests": 624,
+      "arrest_rate": 0.08132412355011077
+    },
+    {
+      "primary_type": "ROBBERY",
+      "year": 2025,
+      "incidents": 4980,
+      "arrests": 518,
+      "arrest_rate": 0.10401606425702811
+    },
+    {
+      "primary_type": "ROBBERY",
+      "year": 2026,
+      "incidents": 3972,
+      "arrests": 348,
+      "arrest_rate": 0.08761329305135952
+    },
+    {
+      "primary_type": "SEX OFFENSE",
+      "year": 2020,
+      "incidents": 891,
+      "arrests": 88,
+      "arrest_rate": 0.09876543209876543
+    },
+    {
+      "primary_type": "SEX OFFENSE",
+      "year": 2021,
+      "incidents": 964,
+      "arrests": 73,
+      "arrest_rate": 0.07572614107883817
+    },
+    {
+      "primary_type": "SEX OFFENSE",
+      "year": 2022,
+      "incidents": 1097,
+      "arrests": 92,
+      "arrest_rate": 0.08386508659981769
+    },
+    {
+      "primary_type": "SEX OFFENSE",
+      "year": 2023,
+      "incidents": 1205,
+      "arrests": 90,
+      "arrest_rate": 0.07468879668049792
+    },
+    {
+      "primary_type": "SEX OFFENSE",
+      "year": 2024,
+      "incidents": 1128,
+      "arrests": 98,
+      "arrest_rate": 0.08687943262411348
+    },
+    {
+      "primary_type": "SEX OFFENSE",
+      "year": 2025,
+      "incidents": 1180,
+      "arrests": 119,
+      "arrest_rate": 0.10084745762711865
+    },
+    {
+      "primary_type": "SEX OFFENSE",
+      "year": 2026,
+      "incidents": 1249,
+      "arrests": 112,
+      "arrest_rate": 0.08967173738991192
+    },
+    {
+      "primary_type": "STALKING",
+      "year": 2020,
+      "incidents": 168,
+      "arrests": 11,
+      "arrest_rate": 0.06547619047619048
+    },
+    {
+      "primary_type": "STALKING",
+      "year": 2021,
+      "incidents": 308,
+      "arrests": 21,
+      "arrest_rate": 0.06818181818181818
+    },
+    {
+      "primary_type": "STALKING",
+      "year": 2022,
+      "incidents": 367,
+      "arrests": 21,
+      "arrest_rate": 0.05722070844686648
+    },
+    {
+      "primary_type": "STALKING",
+      "year": 2023,
+      "incidents": 456,
+      "arrests": 30,
+      "arrest_rate": 0.06578947368421052
+    },
+    {
+      "primary_type": "STALKING",
+      "year": 2024,
+      "incidents": 427,
+      "arrests": 28,
+      "arrest_rate": 0.06557377049180328
+    },
+    {
+      "primary_type": "STALKING",
+      "year": 2025,
+      "incidents": 488,
+      "arrests": 23,
+      "arrest_rate": 0.0471311475409836
+    },
+    {
+      "primary_type": "STALKING",
+      "year": 2026,
+      "incidents": 560,
+      "arrests": 32,
+      "arrest_rate": 0.05714285714285714
+    },
+    {
+      "primary_type": "THEFT",
+      "year": 2020,
+      "incidents": 35473,
+      "arrests": 2464,
+      "arrest_rate": 0.06946128041045302
+    },
+    {
+      "primary_type": "THEFT",
+      "year": 2021,
+      "incidents": 33152,
+      "arrests": 1257,
+      "arrest_rate": 0.03791626447876448
+    },
+    {
+      "primary_type": "THEFT",
+      "year": 2022,
+      "incidents": 45754,
+      "arrests": 1660,
+      "arrest_rate": 0.036280980897845
+    },
+    {
+      "primary_type": "THEFT",
+      "year": 2023,
+      "incidents": 47643,
+      "arrests": 2303,
+      "arrest_rate": 0.048338685641122515
+    },
+    {
+      "primary_type": "THEFT",
+      "year": 2024,
+      "incidents": 51177,
+      "arrests": 3356,
+      "arrest_rate": 0.06557633311839303
+    },
+    {
+      "primary_type": "THEFT",
+      "year": 2025,
+      "incidents": 46806,
+      "arrests": 4181,
+      "arrest_rate": 0.08932615476648292
+    },
+    {
+      "primary_type": "THEFT",
+      "year": 2026,
+      "incidents": 42166,
+      "arrests": 3821,
+      "arrest_rate": 0.09061803348669545
+    },
+    {
+      "primary_type": "WEAPONS VIOLATION",
+      "year": 2020,
+      "incidents": 6892,
+      "arrests": 4433,
+      "arrest_rate": 0.6432095182820662
+    },
+    {
+      "primary_type": "WEAPONS VIOLATION",
+      "year": 2021,
+      "incidents": 7661,
+      "arrests": 4796,
+      "arrest_rate": 0.6260279336901188
+    },
+    {
+      "primary_type": "WEAPONS VIOLATION",
+      "year": 2022,
+      "incidents": 7637,
+      "arrests": 4760,
+      "arrest_rate": 0.6232813932172319
+    },
+    {
+      "primary_type": "WEAPONS VIOLATION",
+      "year": 2023,
+      "incidents": 7403,
+      "arrests": 4328,
+      "arrest_rate": 0.5846278535728758
+    },
+    {
+      "primary_type": "WEAPONS VIOLATION",
+      "year": 2024,
+      "incidents": 6956,
+      "arrests": 4136,
+      "arrest_rate": 0.5945945945945946
+    },
+    {
+      "primary_type": "WEAPONS VIOLATION",
+      "year": 2025,
+      "incidents": 4825,
+      "arrests": 3774,
+      "arrest_rate": 0.7821761658031088
+    },
+    {
+      "primary_type": "WEAPONS VIOLATION",
+      "year": 2026,
+      "incidents": 4271,
+      "arrests": 3239,
+      "arrest_rate": 0.7583704050573636
+    }
+  ],
+  "arrest_composition": [
+    {
+      "primary_type": "BATTERY",
+      "incidents": 292283,
+      "arrests": 48737,
+      "arrest_rate": 0.16674592774810715,
+      "record_share": 0.18034145318130212,
+      "arrest_share": 0.21559606647880844
+    },
+    {
+      "primary_type": "NARCOTICS",
+      "incidents": 42027,
+      "arrests": 41040,
+      "arrest_rate": 0.9765150974373616,
+      "record_share": 0.025931067673626535,
+      "arrest_share": 0.18154713191805608
+    },
+    {
+      "primary_type": "WEAPONS VIOLATION",
+      "incidents": 52360,
+      "arrests": 33714,
+      "arrest_rate": 0.6438884644766998,
+      "record_share": 0.032306629152475445,
+      "arrest_share": 0.14913937635198202
+    },
+    {
+      "primary_type": "THEFT",
+      "incidents": 352570,
+      "arrests": 22189,
+      "arrest_rate": 0.06293501999602916,
+      "record_share": 0.21753911841650625,
+      "arrest_share": 0.09815665960355131
+    },
+    {
+      "primary_type": "OTHER OFFENSE",
+      "incidents": 104112,
+      "arrests": 16804,
+      "arrest_rate": 0.16140310434916244,
+      "record_share": 0.06423811639271435,
+      "arrest_share": 0.07433523403389411
+    },
+    {
+      "primary_type": "ASSAULT",
+      "incidents": 144916,
+      "arrests": 16140,
+      "arrest_rate": 0.11137486543928897,
+      "record_share": 0.0894145811737993,
+      "arrest_share": 0.07139792176309515
+    },
+    {
+      "primary_type": "CRIMINAL TRESPASS",
+      "incidents": 31480,
+      "arrests": 9927,
+      "arrest_rate": 0.31534307496823377,
+      "record_share": 0.019423466113825952,
+      "arrest_share": 0.043913703181056106
+    },
+    {
+      "primary_type": "CRIMINAL DAMAGE",
+      "incidents": 183564,
+      "arrests": 7145,
+      "arrest_rate": 0.03892375411300691,
+      "record_share": 0.11326077298978232,
+      "arrest_share": 0.03160707255249782
+    },
+    {
+      "primary_type": "ROBBERY",
+      "incidents": 54721,
+      "arrests": 4023,
+      "arrest_rate": 0.07351839330421593,
+      "record_share": 0.03376338911101239,
+      "arrest_share": 0.0177963964840726
+    },
+    {
+      "primary_type": "MOTOR VEHICLE THEFT",
+      "incidents": 125439,
+      "arrests": 4017,
+      "arrest_rate": 0.03202353335087174,
+      "record_share": 0.07739708277802458,
+      "arrest_share": 0.017769854505722008
+    },
+    {
+      "primary_type": "INTERFERENCE WITH PUBLIC OFFICER",
+      "incidents": 4427,
+      "arrests": 3949,
+      "arrest_rate": 0.8920262028461712,
+      "record_share": 0.0027315020484722837,
+      "arrest_share": 0.01746904541774862
+    },
+    {
+      "primary_type": "PUBLIC PEACE VIOLATION",
+      "incidents": 6600,
+      "arrests": 3053,
+      "arrest_rate": 0.4625757575757576,
+      "record_share": 0.004072264178883459,
+      "arrest_share": 0.0135054433173934
+    },
+    {
+      "primary_type": "DECEPTIVE PRACTICE",
+      "incidents": 114769,
+      "arrests": 2961,
+      "arrest_rate": 0.025799649731199192,
+      "record_share": 0.07081358902216299,
+      "arrest_share": 0.013098466316017642
+    },
+    {
+      "primary_type": "BURGLARY",
+      "incidents": 60449,
+      "arrests": 2953,
+      "arrest_rate": 0.048851097619480886,
+      "record_share": 0.03729762081050397,
+      "arrest_share": 0.013063077011550184
+    },
+    {
+      "primary_type": "HOMICIDE",
+      "incidents": 4386,
+      "arrests": 1791,
+      "arrest_rate": 0.40834473324213405,
+      "record_share": 0.0027062046497852805,
+      "arrest_share": 0.007922780537652009
+    },
+    {
+      "primary_type": "PROSTITUTION",
+      "incidents": 1483,
+      "arrests": 1433,
+      "arrest_rate": 0.9662845583277141,
+      "record_share": 0.0009150254208006318,
+      "arrest_share": 0.006339109162733293
+    },
+    {
+      "primary_type": "CONCEALED CARRY LICENSE VIOLATION",
+      "incidents": 1399,
+      "arrests": 1343,
+      "arrest_rate": 0.9599714081486777,
+      "record_share": 0.0008631966039784787,
+      "arrest_share": 0.005940979487474398
+    },
+    {
+      "primary_type": "LIQUOR LAW VIOLATION",
+      "incidents": 1300,
+      "arrests": 1264,
+      "arrest_rate": 0.9723076923076923,
+      "record_share": 0.0008021126412952268,
+      "arrest_share": 0.005591510105858257
+    },
+    {
+      "primary_type": "OFFENSE INVOLVING CHILDREN",
+      "incidents": 12806,
+      "arrests": 1222,
+      "arrest_rate": 0.0954240199906294,
+      "record_share": 0.007901426526482057,
+      "arrest_share": 0.005405716257404106
+    },
+    {
+      "primary_type": "SEX OFFENSE",
+      "incidents": 8845,
+      "arrests": 771,
+      "arrest_rate": 0.08716789146410402,
+      "record_share": 0.005457451009427908,
+      "arrest_share": 0.0034106442180511995
+    },
+    {
+      "primary_type": "CRIMINAL SEXUAL ASSAULT",
+      "incidents": 11563,
+      "arrests": 590,
+      "arrest_rate": 0.05102482054830061,
+      "record_share": 0.007134483439459006,
+      "arrest_share": 0.0026099612044749774
+    },
+    {
+      "primary_type": "ARSON",
+      "incidents": 3225,
+      "arrests": 305,
+      "arrest_rate": 0.09457364341085271,
+      "record_share": 0.001989856360136236,
+      "arrest_share": 0.0013492172328218104
+    },
+    {
+      "primary_type": "OBSCENITY",
+      "incidents": 367,
+      "arrests": 209,
+      "arrest_rate": 0.5694822888283378,
+      "record_share": 0.00022644256873488326,
+      "arrest_share": 0.0009245455792123226
+    },
+    {
+      "primary_type": "STALKING",
+      "incidents": 3227,
+      "arrests": 194,
+      "arrest_rate": 0.06011775643012086,
+      "record_share": 0.001991090379584382,
+      "arrest_share": 0.00085819063333584
+    },
+    {
+      "primary_type": "GAMBLING",
+      "incidents": 113,
+      "arrests": 111,
+      "arrest_rate": 0.9823008849557522,
+      "record_share": 6.972209882027741e-05,
+      "arrest_share": 0.0004910265994859704
+    },
+    {
+      "primary_type": "PUBLIC INDECENCY",
+      "incidents": 61,
+      "arrests": 56,
+      "arrest_rate": 0.9180327868852459,
+      "record_share": 3.7637593168468336e-05,
+      "arrest_share": 0.00024772513127220124
+    },
+    {
+      "primary_type": "KIDNAPPING",
+      "incidents": 747,
+      "arrests": 54,
+      "arrest_rate": 0.07228915662650602,
+      "record_share": 0.0004609062638827188,
+      "arrest_share": 0.00023887780515533693
+    },
+    {
+      "primary_type": "INTIMIDATION",
+      "incidents": 1230,
+      "arrests": 29,
+      "arrest_rate": 0.023577235772357725,
+      "record_share": 0.0007589219606100992,
+      "arrest_share": 0.0001282862286945328
+    },
+    {
+      "primary_type": "OTHER NARCOTIC VIOLATION",
+      "incidents": 38,
+      "arrests": 19,
+      "arrest_rate": 0.5,
+      "record_share": 2.3446369514783554e-05,
+      "arrest_share": 8.404959811021115e-05
+    },
+    {
+      "primary_type": "NON-CRIMINAL",
+      "incidents": 19,
+      "arrests": 7,
+      "arrest_rate": 0.3684210526315789,
+      "record_share": 1.1723184757391777e-05,
+      "arrest_share": 3.0965641409025155e-05
+    },
+    {
+      "primary_type": "HUMAN TRAFFICKING",
+      "incidents": 116,
+      "arrests": 4,
+      "arrest_rate": 0.034482758620689655,
+      "record_share": 7.157312799249716e-05,
+      "arrest_share": 1.7694652233728663e-05
+    },
+    {
+      "primary_type": "CRIM SEXUAL ASSAULT",
+      "incidents": 77,
+      "arrests": 3,
+      "arrest_rate": 0.03896103896103896,
+      "record_share": 4.7509748753640356e-05,
+      "arrest_share": 1.3270989175296496e-05
+    },
+    {
+      "primary_type": "RITUALISM",
+      "incidents": 1,
+      "arrests": 0,
+      "arrest_rate": 0.0,
+      "record_share": 6.170097240732514e-07,
+      "arrest_share": 0.0
+    }
+  ],
+  "area_concentration": {
+    "communities": 77,
+    "known_records": 1618369,
+    "top5_share": 0.20087013530288828,
+    "top10_share": 0.33868851912017595,
+    "top20_share": 0.5433105799727997,
+    "largest": 84214,
+    "smallest": 1833,
+    "largest_to_smallest": 45.94326241134752
+  },
   "window": {
     "start": "2020-01-01",
     "end_exclusive": "2026-11-01",

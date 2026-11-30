@@ -86,5 +86,54 @@ class SQLTests(unittest.TestCase):
     def test_adjusted_excludes_unknown_community(self):
         self.assertNotIn(None, [r[0] for r in self.query('area_adjusted')])
 
+    def test_area_profile_shares_and_location_quotient(self):
+        # Austin: 3 THEFT + 1 BATTERY; Loop: 4 BATTERY. Citywide THEFT share 3/8.
+        self.db.executescript('''DELETE FROM crimes;
+          INSERT INTO community_areas VALUES (32,'Loop');
+          INSERT INTO crimes(year,month,primary_type,arrest,community_area) VALUES
+          (2025,1,'THEFT',0,25),(2025,1,'THEFT',0,25),(2025,1,'THEFT',0,25),(2025,1,'BATTERY',0,25),
+          (2025,1,'BATTERY',0,32),(2025,1,'BATTERY',0,32),(2025,1,'BATTERY',0,32),(2025,1,'BATTERY',0,32),
+          (2025,1,'THEFT',0,NULL);''')
+        rows = {(r[0], r[3]): r for r in self.query('area_profile')}
+        austin_theft = rows[(25, 'THEFT')]
+        self.assertEqual(austin_theft[2], 1)              # ranked first in Austin
+        self.assertAlmostEqual(austin_theft[5], 0.75)     # share within Austin
+        self.assertAlmostEqual(austin_theft[6], 3/8)      # unknown community excluded
+        self.assertAlmostEqual(austin_theft[7], 2.0)      # 0.75 / 0.375
+        self.assertNotIn((32, 'THEFT'), rows)
+        self.assertAlmostEqual(rows[(32, 'BATTERY')][7], 1/(5/8))
+
+    def test_area_change_shares(self):
+        self.db.executescript('''DELETE FROM crimes;
+          INSERT INTO community_areas VALUES (32,'Loop');
+          INSERT INTO crimes(year,month,primary_type,arrest,community_area) VALUES
+          (2024,1,'THEFT',0,25),(2025,1,'THEFT',0,25),(2025,1,'THEFT',0,25),
+          (2025,1,'THEFT',0,32),(2025,1,'THEFT',0,32),(2026,1,'THEFT',0,32),
+          (2025,11,'THEFT',0,32),(2025,1,'THEFT',0,NULL);''')
+        rows = {r[0]: r for r in self.db.execute((SQL / 'area_change.sql').read_text(),
+            {'comparison_months':10,'base_year':2024,'peak_year':2025,'end_year':2026})}
+        self.assertNotIn(None, rows)
+        # Austin 1 -> 2 -> 0 ; Loop 0 -> 2 -> 1 (month 11 excluded)
+        self.assertEqual(rows[25][2:6], (1, 2, 0, 1))
+        self.assertEqual(rows[32][2:6], (0, 2, 1, 2))
+        self.assertAlmostEqual(rows[32][6], 2/3)          # share of the rise
+        self.assertIsNone(rows[32][7])                    # no base: percent undefined
+        self.assertAlmostEqual(rows[25][9], 2/3)          # share of the fall
+        self.assertAlmostEqual(rows[25][10], -1.0)        # percent fall
+
+    def test_category_arrest_year_uses_equal_months(self):
+        rows = self.query('category_arrest_year')
+        self.assertEqual(rows, [('BATTERY',2026,1,0,0.0),('THEFT',2025,1,1,1.0)])
+
+    def test_arrest_composition_shares(self):
+        self.db.executescript('''DELETE FROM crimes;
+          INSERT INTO crimes(year,month,primary_type,arrest) VALUES
+          (2025,1,'NARCOTICS',1),(2025,1,'THEFT',0),(2025,1,'THEFT',0),(2025,1,'THEFT',1);''')
+        rows = {r[0]: r for r in self.query('arrest_composition')}
+        self.assertEqual(list(rows), ['NARCOTICS','THEFT'])  # ordered by arrests, then name
+        self.assertAlmostEqual(rows['NARCOTICS'][4], 0.25)
+        self.assertAlmostEqual(rows['NARCOTICS'][5], 0.5)
+        self.assertAlmostEqual(sum(r[5] for r in rows.values()), 1.0)
+
 if __name__ == '__main__':
     unittest.main()

@@ -6,7 +6,7 @@
 | Store API data in a database | Staged, normalized SQLite: `crimes` fact table plus `crime_types` and `community_areas` dimensions, primary/foreign keys, checks and indices |
 | DAG measures start to finish | Executable `DAG`, task durations/status in `reports/run.json` |
 | Easy-to-run repository | Standard-library Python, README commands, Dockerfile, automated tests |
-| Exploratory analysis and insights | SQL aggregation tables, thirteen SVG figures, offline dashboard, findings |
+| Exploratory analysis and insights | SQL aggregation tables, eighteen SVG figures, offline dashboard, findings |
 | PowerPoint presentation | Twelve-slide deck, five speakers, ten minutes, embedded speaker notes |
 | Reproducible years later | Raw snapshot archive, SHA-256 checks, offline replay, fixed scope |
 

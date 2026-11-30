@@ -16,6 +16,10 @@ These are the actual SQL files executed by `src/pipeline.py:analyze`, not duplic
 | subtype_year.sql | Three grouping columns | Source sub-type (description) counts by year |
 | label_changes.sql | Multiple CTEs, scalar subquery, conditional MIN | Sub-types that appear abruptly, flagging likely recording changes |
 | area_adjusted.sql | Two CTEs, JOIN USING, weighted average (direct standardization) | Crude and crime-mix-adjusted arrest share by community |
+| area_profile.sql | Partitioned window sums, `ROW_NUMBER() OVER (PARTITION BY …)` | Each community's three largest categories, shares and location quotients |
+| area_change.sql | CTE, conditional SUM, `SUM() OVER ()`, NULLIF | Each community's share of the rise to the peak year and the fall since |
+| category_arrest_year.sql | Equal-month filter, two grouping columns | Recorded arrest share by category and year |
+| arrest_composition.sql | Window over an aggregate, `SUM(SUM(…)) OVER ()` | Each category's share of records versus share of arrests |
 
 Run the pipeline first to create `data/crimes.sqlite`. Example using Python, with no SQLite CLI dependency:
 
