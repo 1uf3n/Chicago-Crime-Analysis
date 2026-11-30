@@ -47,5 +47,28 @@ class SQLTests(unittest.TestCase):
         self.assertEqual(self.query('season'),[('Autumn',2)])
         self.assertEqual(sum(r[2] for r in self.query('time')),3)
 
+    def test_category_change_shares(self):
+        # Base 2024 -> peak 2025 -> end 2026, equal months only (month 11 excluded).
+        self.db.executescript('''ALTER TABLE crimes ADD COLUMN description TEXT;
+          INSERT INTO crimes(year,month,primary_type,arrest) VALUES
+          (2024,1,'THEFT',0),(2025,1,'THEFT',0),(2025,2,'THEFT',0),
+          (2025,3,'BATTERY',0),(2025,11,'BATTERY',0);''')
+        rows = self.db.execute((SQL / 'category_change.sql').read_text(),
+            {'comparison_months':10,'base_year':2024,'peak_year':2025,'end_year':2026}).fetchall()
+        by_type = {r[0]: r for r in rows}
+        # THEFT: 1 -> 3 -> 0 ; BATTERY: 0 -> 1 -> 1 (month 11 excluded)
+        self.assertEqual(by_type['THEFT'][1:5], (1, 3, 0, 2))
+        self.assertEqual(by_type['BATTERY'][1:5], (0, 1, 1, 1))
+        self.assertAlmostEqual(sum(r[5] for r in rows), 1.0)
+        self.assertAlmostEqual(by_type['THEFT'][5], 2/3)
+
+    def test_label_changes_flags_new_label_only(self):
+        self.db.execute('ALTER TABLE crimes ADD COLUMN description TEXT')
+        old = [(2020,1,'THEFT','OLD')] * 150 + [(2023,5,'THEFT','OLD')] * 120
+        new = [(2020,3,'THEFT','NEW')] * 2 + [(2024,8,'THEFT','NEW')] * 100
+        self.db.executemany('INSERT INTO crimes(year,month,primary_type,description,arrest) VALUES(?,?,?,?,0)', old + new)
+        rows = self.db.execute((SQL / 'label_changes.sql').read_text()).fetchall()
+        self.assertEqual(rows, [('THEFT','NEW',202408,2)])
+
 if __name__ == '__main__':
     unittest.main()

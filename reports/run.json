@@ -1,5 +1,5 @@
 {
-  "run_id": "20261110T165005-0a21f3",
+  "run_id": "20261129T201546-56aac7",
   "snapshot": "data/raw/snapshot-2026-11-10",
   "mode": "offline_replay",
   "tasks": [
@@ -15,7 +15,7 @@
         "extract"
       ],
       "status": "success",
-      "seconds": 6.2
+      "seconds": 13.079
     },
     {
       "task": "validate",
@@ -23,7 +23,7 @@
         "transform_load"
       ],
       "status": "success",
-      "seconds": 1.596
+      "seconds": 2.998
     },
     {
       "task": "analyze",
@@ -31,7 +31,7 @@
         "validate"
       ],
       "status": "success",
-      "seconds": 3.501
+      "seconds": 11.513
     },
     {
       "task": "visualize",
@@ -39,7 +39,7 @@
         "analyze"
       ],
       "status": "success",
-      "seconds": 0.048
+      "seconds": 0.08
     }
   ]
 }

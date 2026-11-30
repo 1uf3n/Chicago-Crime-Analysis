@@ -1,7 +1,7 @@
 import sys,unittest,tempfile,json,gzip,sqlite3
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
-from pipeline import clean,load,validate,digest,DAG,request
+from pipeline import clean,load,validate,digest,DAG,request,change_years
 from unittest.mock import patch
 import urllib.error
 BOUNDARIES=[{'area_num_1':str(n),'community':f'AREA {n}'} for n in range(1,78)]
@@ -50,4 +50,9 @@ class PipelineTests(unittest.TestCase):
     def test_dag_order(self):
         seen=set()
         for task,deps in DAG.items():self.assertTrue(set(deps)<=seen);seen.add(task)
+    def test_change_years_uses_low_point_before_peak(self):
+        annual=[{'year':y,'incidents':n} for y,n in [(2020,180),(2021,175),(2022,200),(2023,221),(2024,220),(2025,202),(2026,195)]]
+        self.assertEqual(change_years(annual,2026),{'base_year':2021,'peak_year':2023,'end_year':2026})
+        self.assertEqual(change_years(annual[:1],2020)['base_year'],2020)
+
 if __name__=='__main__':unittest.main()
