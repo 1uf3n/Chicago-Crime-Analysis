@@ -1,5 +1,6 @@
 """Offline SVG charts and geographic choropleth without third-party dependencies."""
 import calendar,html,json,math
+import interactive
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -61,6 +62,22 @@ def lines(title,years,series,note='',fmt=lambda v:f'{v/1000:.1f}k',top=None):
     body+=f'<text x="30" y="530" style="font-size:13px">{html.escape(note)}</text>'
     return svg(title,body)
 
+def project(p):
+    """Longitude/latitude to the SVG plane shared by the static and interactive maps."""
+    return (40+(p[0]+87.95)*1500,70+(42.03-p[1])*1050)
+def community_paths(bounds):
+    """SVG path per community area, plus a padded bounding box (x, y, width, height)."""
+    paths={};xs=[];ys=[]
+    for r in bounds:
+        geom=r['the_geom'];polys=geom['coordinates'] if geom['type']=='MultiPolygon' else [geom['coordinates']];path=''
+        for poly in polys:
+            for ring in poly:
+                pts=[project(p) for p in ring];xs+=[x for x,_ in pts];ys+=[y for _,y in pts]
+                path+='M'+' L'.join(f'{x:.2f},{y:.2f}' for x,y in pts)+'Z'
+        paths[int(r['area_num_1'])]=path
+    pad=8;box=(math.floor(min(xs))-pad,math.floor(min(ys))-pad,math.ceil(max(xs)-min(xs))+2*pad,math.ceil(max(ys)-min(ys))+2*pad)
+    return paths,box
+
 def build(a,raw):
     out=ROOT/'reports/figures';out.mkdir(exist_ok=True)
     charts={}; annual=a['annual']; months=a['window']['comparison_months']; period=f'January–{calendar.month_name[months]}'
@@ -118,13 +135,9 @@ def build(a,raw):
     body+='<text x="30" y="490">Local incident time. Darker = more reported incidents. Midnight may include estimated times.</text>'
     charts['time']=svg('Day of week × hour of day, all records',body)
     counts={r['community_area']:r['incidents'] for r in areas};maximum=max(counts.values());body=''
-    def project(p):return (40+(p[0]+87.95)*1500,70+(42.03-p[1])*1050)
-    for r in bounds:
-        area=int(r['area_num_1']);n=counts.get(area,0);path=''
-        geom=r['the_geom'];polys=geom['coordinates'] if geom['type']=='MultiPolygon' else [geom['coordinates']]
-        for poly in polys:
-            for ring in poly:
-                pts=[project(p) for p in ring];path+='M'+' L'.join(f'{x:.2f},{y:.2f}' for x,y in pts)+'Z'
+    paths,box=community_paths(bounds)
+    for area,path in paths.items():
+        n=counts.get(area,0)
         intensity=n/maximum;color=f'rgb({int(225-205*intensity)},{int(241-135*intensity)},{int(246-100*intensity)})'
         body+=f'<path d="{path}" fill="{color}" stroke="white" stroke-width="1" fill-rule="evenodd"><title>{html.escape(names[area])}: {n:,}</title></path>'
     body+='<text x="680" y="110">Reported incident counts</text><text x="680" y="145">Darker = more incidents</text>'
@@ -163,7 +176,8 @@ def build(a,raw):
             charts[f'driver_{k+1}_subtypes']=lines(f'Inside {driver.title()}: largest sub-types, {period}',years,
                 [(d.title(),c,sub[d]) for d,c in zip(top3+[d for d in flagged if d not in top3],colors)],note)
     for name,content in charts.items(): (out/f'{name}.svg').write_text(content)
-    body=''.join(f'<section>{v}</section>' for v in charts.values())
-    page=f'<!doctype html><html lang="en"><meta charset="utf-8"><title>Chicago crime analysis</title><style>body{{max-width:1100px;margin:40px auto;font:18px Arial;background:#eef3f5;color:#183044}}section{{margin:30px 0}}svg{{width:100%}}</style><h1>Chicago crime patterns, 2020–2026</h1><p>Coverage: {a["window"]["start"]} through {a["window"]["end_exclusive"]} (exclusive). Equal-month annual comparison. Other charts use the entire window, except seasonality, which uses complete years.</p>{body}<p>Source: City of Chicago Crimes API ijzp-q8t2 and community boundaries igwz-8jzy. Reported crimes exclude unreported events. Arrest flags are neither convictions nor a measure of clearance. Counts are not adjusted for population or exposure. See methodology and snapshot manifest.</p></html>'
+    # Charts that have an interactive panel are left out of the static appendix.
+    replaced={'community_map','time','category_trends','area_arrests','area_arrests_adjusted'}
+    page=interactive.dashboard(a,names,paths,{k:v for k,v in charts.items() if k not in replaced},box)
     (ROOT/'reports/dashboard.html').write_text(page)
     (ROOT/'reports/area_names.json').write_text(json.dumps(names,indent=2))

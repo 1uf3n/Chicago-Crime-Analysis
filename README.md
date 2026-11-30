@@ -15,7 +15,7 @@ python3 src/pipeline.py
 
 On Windows use `python` instead of `python3`. The full download can take several minutes or longer depending on API load. Requests retry transient failures six times. Optional: set `SOCRATA_APP_TOKEN` to your own Socrata application token to improve throttling limits. Never commit the token.
 
-Open **reports/dashboard.html** directly in a browser. It works offline and includes eighteen charts, including the community choropleth. Hover over map polygons for names and counts. Prepared results are included, so you can inspect findings before downloading data.
+Open **reports/dashboard.html** directly in a browser. It is interactive and still works fully offline: the data is embedded in the page and drawn with plain JavaScript, with no external libraries. Explore a community map (coloured by records, crude or crime-mix-adjusted arrest share), compare arrest shares across 7, 15 or all 77 communities, chart any crime category over time, and hover over the weekday × hour heatmap. Clicking a community follows it across panels. The static charts are kept in a collapsible section and in `reports/figures/`. Prepared results are included, so you can inspect findings before downloading data.
 
 ## Classroom requirements
 
@@ -62,7 +62,8 @@ Replay replaces `data/crimes.sqlite` only after a successful load. Repeated repl
 ## Repository guide
 
 - `src/pipeline.py`: API retries, keyset pagination, checksums, cleaning, SQLite load, validation, SQL, measured DAG
-- `src/visualize.py`: self-contained SVG charts and HTML dashboard
+- `src/visualize.py`: self-contained SVG charts
+- `src/interactive.py`: interactive HTML dashboard (embedded data, vanilla JavaScript)
 - `tests/`: correctness and failure-path checks
 - `config/project.json`: fixed API endpoints, interval and page size
 - `reports/`: prepared aggregate CSV/JSON, charts, run timings and findings
